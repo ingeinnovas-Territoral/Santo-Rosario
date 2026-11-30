@@ -101,7 +101,31 @@ summary::-webkit-details-marker{display:none}
 .txt .tr{font-size:.8em;color:var(--soft);font-style:italic;margin-top:-.45em}.lit .tr{flex-basis:100%;font-size:.8em;color:var(--soft);font-style:italic}
 .w{transition:color .25s,background .25s;border-radius:4px}.w.ok{color:var(--rose)}.w.now{background:color-mix(in srgb,var(--rose) 18%,transparent);box-shadow:0 2px 0 var(--rose)}
 #vstat{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(90px + env(safe-area-inset-bottom));background:var(--ink);color:var(--bg);padding:9px 16px;border-radius:20px;font-size:14px;line-height:1.35;width:max-content;max-width:92vw;text-align:center;opacity:0;pointer-events:none;transition:opacity .3s;z-index:6}#vstat.on{opacity:.94}
-@media(prefers-reduced-motion:reduce){#mic[aria-pressed=true]{animation:none}.ring.on{animation:none}.prog i,.bead{transition:none}}
+.scene{margin:0 0 14px;border-radius:16px;overflow:hidden;aspect-ratio:16/9;box-shadow:0 8px 24px rgba(10,18,48,.18)}.scene svg{display:block;width:100%;height:100%}
+.an [style]{transform-box:fill-box;transform-origin:center}.an .ob[style]{transform-origin:50% 100%}
+@keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}
+@keyframes pl{0%,100%{transform:scale(.9);opacity:.75}50%{transform:scale(1.08);opacity:1}}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes sw{0%,100%{transform:rotate(-2.5deg)}50%{transform:rotate(2.5deg)}}
+@keyframes dsc{0%{transform:translateY(-60px);opacity:0}30%{opacity:1}70%,100%{transform:translateY(0);opacity:1}}
+@keyframes flk{0%,100%{transform:scaleY(1)}33%{transform:scaleY(1.14) skewX(3deg)}66%{transform:scaleY(.9) skewX(-3deg)}}
+@keyframes flap{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.5)}}
+@keyframes flow{to{transform:translateX(-40px)}}
+@keyframes rip{0%{transform:scale(.3);opacity:.9}100%{transform:scale(2.4);opacity:0}}
+@keyframes wine{0%,25%{fill:#6fb3e0}65%,100%{fill:#8e1b3a}}
+@keyframes grow{0%{transform:scale(.1)}60%,100%{transform:scale(1)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes drift{0%,100%{transform:translateX(-12px)}50%{transform:translateX(12px)}}
+@keyframes op{from{offset-distance:0%}to{offset-distance:100%}}
+@keyframes rise{0%{transform:translateY(0);opacity:0}15%,80%{opacity:1}100%{transform:translateY(-100px);opacity:0}}
+@keyframes roll{0%,20%{transform:translateX(0) rotate(0)}70%,100%{transform:translateX(-62px) rotate(-220deg)}}
+@keyframes fall{0%{transform:translateY(0);opacity:0}20%{opacity:.9}100%{transform:translateY(140px);opacity:0}}
+@keyframes walkR{0%{transform:translateX(-56px)}65%,100%{transform:translateX(0)}}
+@keyframes walkL{0%{transform:translateX(56px)}65%,100%{transform:translateX(0)}}
+@keyframes meet{0%,55%{opacity:0;transform:scale(.4)}80%,100%{opacity:1;transform:scale(1)}}
+@keyframes sunup{from{transform:translateY(36px)}to{transform:translateY(0)}}
+@keyframes dim{0%,100%{opacity:1}50%{opacity:.35}}
+@media(prefers-reduced-motion:reduce){.an *{animation:none!important}#mic[aria-pressed=true]{animation:none}.ring.on{animation:none}.prog i,.bead{transition:none}}
 </style>
 </head>
 <body>
@@ -130,7 +154,7 @@ summary::-webkit-details-marker{display:none}
    <div class="chips"><button id="tm" aria-label="Texto más pequeño">A−</button><button id="tp" aria-label="Texto más grande">A+</button></div>
    <h3>Rosario</h3>
    <div class="chips"><button id="reset">Empezar de nuevo</button></div>
-   <p style="font-size:13px;color:var(--soft);margin:14px 0 0">Versión 7 · pronunciación del latín</p>
+   <p style="font-size:13px;color:var(--soft);margin:14px 0 0">Versión 8 · animaciones de los misterios</p>
   </div>
  </details>
 </header>
@@ -327,6 +351,49 @@ function emblem(k){
  return`<svg viewBox="0 0 120 120" class="emb" aria-hidden="true">${s}</svg>`;
 }
 const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;let dir=1;
+/* Animaciones de los misterios: SVG propio, 320×180 */
+const an=(k,d,dl=0,ex="ease-in-out infinite")=>`style="animation:${k} ${d}s ${dl}s ${ex}"`;
+const sky=(a,b)=>`<defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient><radialGradient id="gl"><stop offset="0" stop-color="#fffbe8"/><stop offset=".4" stop-color="#ffe08a" stop-opacity=".75"/><stop offset="1" stop-color="#ffd36b" stop-opacity="0"/></radialGradient></defs><rect width="320" height="180" fill="url(#sk)"/>`;
+const glow=(x,y,r,a=an("pl",4))=>`<g ${a}><circle cx="${x}" cy="${y}" r="${r}" fill="url(#gl)"/></g>`;
+const stars=(n,h=90)=>Array.from({length:n},(_,i)=>`<circle cx="${(i*73+17)%316+2}" cy="${(i*41+9)%h+4}" r="${i%3?1:1.6}" fill="#fff" ${an("tw",3+i%3,(i*.37).toFixed(2))}/>`).join("");
+const fig=(x,y,robe,veil,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M-11 10L11 10L16 50L-16 50Z" fill="${robe}"/>${veil?`<path d="M-10 6Q-11-11 0-11Q11-11 10 6L14 26L-14 26Z" fill="${veil}"/>`:""}<circle cy="1" r="7" fill="#e9c9a3"/>${veil?"":`<path d="M-7 0Q0-10 7 0Z" fill="#5a3a22"/>`}</g>`;
+const dove=(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><g ${an("flap",.9)}><path d="M-2-1L-14-15L5-3Z" fill="#fff"/><path d="M-2 1L-12 13L5 2Z" fill="#eef2f8"/></g><ellipse rx="9" ry="4" fill="#fff"/><circle cx="8" cy="-2" r="3" fill="#fff"/><path d="M-8 0L-17-4L-17 4Z" fill="#fff"/></g>`;
+const flame=(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><g class="ob" ${an("flk",1.4)}><path d="M0-14C6-6 7 0 0 6C-7 0-6-6 0-14Z" fill="#ffae42"/><path d="M0-6C3-2 3 1 0 4C-3 1-3-2 0-6Z" fill="#fff3b0"/></g></g>`;
+const cross=(x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})"><rect x="-3" y="-30" width="6" height="62" fill="${c}"/><rect x="-15" y="-19" width="30" height="6" fill="${c}"/></g>`;
+const cloud=(x,y,s=1,c="#fff")=>`<g transform="translate(${x} ${y}) scale(${s})" fill="${c}"><ellipse rx="26" ry="10"/><ellipse cx="-14" cy="-6" rx="13" ry="10"/><ellipse cx="10" cy="-9" rx="15" ry="12"/></g>`;
+const temple=(c="#efe3c8",d="#c9b48a")=>`<path d="M70 70L160 38L250 70Z" fill="${d}"/><rect x="74" y="70" width="172" height="8" fill="${c}"/>${[88,120,184,216].map(x=>`<rect x="${x}" y="78" width="14" height="70" fill="${c}"/>`).join("")}<rect x="66" y="148" width="188" height="8" fill="${d}"/><rect x="58" y="156" width="204" height="8" fill="${c}"/>`;
+const jar=(x,y)=>`M${x-9} ${y}q-5-14 0-26q-3-4 2-7h14q5 3 2 7q5 12 0 26z`;
+const SC={
+goz:[
+()=>sky("#1b2a5e","#c9a7d8")+stars(14,70)+`<g ${an("pl",5)}><path d="M250 0L300 0L190 150L150 150Z" fill="#fff4c8" opacity=".35"/></g>`+`<g ${an("dsc",6,0,"ease-out infinite")}>${dove(232,40,1.1)}</g>`+glow(150,128,40)+`<path d="M150 178L150 120" stroke="#3f7a3a" stroke-width="3"/><path d="M150 160Q132 150 128 136Q146 142 150 156ZM150 150Q168 140 172 126Q154 132 150 146Z" fill="#4f8f45"/><g class="ob" ${an("grow",6,0,"ease-out infinite")}><path d="M150 122Q138 102 150 90Q162 102 150 122ZM150 122Q128 112 124 100Q144 104 150 122ZM150 122Q172 112 176 100Q156 104 150 122Z" fill="#fff"/><circle cx="150" cy="112" r="3" fill="#f2c94c"/></g>`,
+()=>sky("#f7c6a3","#fdebd3")+`<circle cx="260" cy="40" r="18" fill="#fff2c2"/><path d="M0 130Q80 100 160 122Q240 144 320 112V180H0Z" fill="#8fb36b"/><path d="M0 150Q100 132 200 150Q260 160 320 146V180H0Z" fill="#6e9a50"/>`+`<g ${an("meet",8,0,"ease-in-out infinite alternate")}>${glow(160,108,34,"")}</g>`+`<g ${an("walkR",8,0,"ease-in-out infinite alternate")}>${fig(140,92,"#e8e1d6","#2e5aa8")}</g><g ${an("walkL",8,0,"ease-in-out infinite alternate")}>${fig(180,92,"#b5875a","#7a4a2a")}</g>`,
+()=>sky("#0b1640","#2a3c7a")+stars(22,80)+`<g ${an("pl",3)}><path d="M160 8L165 26L183 31L165 36L160 54L155 36L137 31L155 26Z" fill="#fff6c8"/></g><path d="M160 40L190 150L130 150Z" fill="#fff4c8" opacity=".12"/>`+`<path d="M92 92L160 58L228 92Z" fill="#3b2614"/><rect x="100" y="92" width="8" height="66" fill="#3b2614"/><rect x="212" y="92" width="8" height="66" fill="#3b2614"/><rect y="158" width="320" height="22" fill="#24180e"/>`+glow(160,138,38)+`<path d="M140 140h40l-6 16h-28z" fill="#8a5a2b"/><ellipse cx="160" cy="139" rx="12" ry="5" fill="#f4e8d4"/>${fig(126,112,"#e8e1d6","#2e5aa8",.8)}${fig(196,112,"#7a5a3a","",.8)}`,
+()=>sky("#f3e3c3","#e2c38f")+temple()+glow(160,104,36)+`<rect x="155" y="112" width="10" height="36" fill="#fff8e6"/>${flame(160,106,1.2)}`+`<g ${an("fl",3)}>${dove(118,52,.8)}</g><g ${an("fl",3,1.4)}>${dove(204,46,.8)}</g>`,
+()=>sky("#ecd9ab","#c9a46a")+`<circle r="10" fill="#fff2b8" style="offset-path:path('M10 70Q160-30 310 70');animation:op 9s linear infinite"/>`+temple("#f3e8d0","#b89a64")+`<g ${an("pl",4)}><rect x="140" y="92" width="40" height="56" rx="20" fill="#ffe9a8"/></g>${fig(160,104,"#f0e6d4","",.7)}`
+],
+lum:[
+()=>sky("#7fb8e6","#dbeef8")+`<g ${an("pl",5)}><path d="M140 0H180L196 120H124Z" fill="#fffbe0" opacity=".45"/></g><g ${an("dsc",6,0,"ease-out infinite")}>${dove(160,52,1.2)}</g>`+`<rect y="120" width="320" height="60" fill="#3d86c6"/><g ${an("flow",4,0,"linear infinite")}>${Array.from({length:10},(_,i)=>`<path d="M${i*40} 132q10-6 20 0t20 0" stroke="#a8d4f2" stroke-width="2" fill="none"/><path d="M${i*40+12} 152q10-6 20 0t20 0" stroke="#a8d4f2" stroke-width="2" fill="none"/>`).join("")}</g>`+[0,1,2].map(i=>`<g ${an("rip",3,i)}><ellipse cx="160" cy="138" rx="22" ry="6" fill="none" stroke="#fff" stroke-width="2"/></g>`).join(""),
+()=>sky("#f2d9b5","#e2b986")+`<rect y="150" width="320" height="30" fill="#8a5a2b"/><defs><clipPath id="jc">${[60,100,140,180,220,260].map(x=>`<path d="${jar(x,150)}"/>`).join("")}</clipPath></defs><rect x="40" y="128" width="240" height="22" fill="#6fb3e0" clip-path="url(#jc)" ${an("wine",6,0,"ease-in-out infinite alternate")}/>`+[60,100,140,180,220,260].map(x=>`<path d="${jar(x,150)}" fill="none" stroke="#9c6b3c" stroke-width="2.5"/>`).join("")+Array.from({length:9},(_,i)=>`<g ${an("tw",2.4,(i*.3).toFixed(1))}><path d="M${50+i*27} ${96+(i%3)*8}l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#fff6c8"/></g>`).join(""),
+()=>sky("#ffc98a","#fff3d6")+`<g ${an("sunup",7,0,"ease-out infinite alternate")}><circle cx="160" cy="132" r="34" fill="#ffe08a"/></g><path d="M0 132Q80 112 160 128Q240 144 320 120V180H0Z" fill="#9cbf6e"/><path d="M0 156Q160 136 320 156V180H0Z" fill="#7aa452"/>`+`<g class="ob" ${an("grow",7,0,"ease-out infinite alternate")}><rect x="157" y="104" width="6" height="40" fill="#6b4a2a"/><circle cx="160" cy="96" r="22" fill="#5f9a48"/><circle cx="144" cy="104" r="14" fill="#6fae55"/><circle cx="176" cy="104" r="14" fill="#6fae55"/></g>`+`<g ${an("drift",6)}><path d="M60 50q5-5 10 0q5-5 10 0" stroke="#5a4a3a" stroke-width="2" fill="none"/><path d="M240 40q4-4 8 0q4-4 8 0" stroke="#5a4a3a" stroke-width="2" fill="none"/></g>`,
+()=>sky("#4f6fa8","#c8d8f0")+`<path d="M40 180L160 52L280 180Z" fill="#5c6f8a"/><path d="M160 52L200 95L176 90L160 104L146 90L122 95Z" fill="#e8eef6"/>`+`<g ${an("spin",30,0,"linear infinite")}>${Array.from({length:16},(_,i)=>`<rect x="159" y="-30" width="2" height="60" fill="#fff6c8" opacity=".55" transform="rotate(${i*22.5} 160 52)"/>`).join("")}</g>`+glow(160,52,52)+`<g ${an("drift",9)}>${cloud(70,70,1,"#eef3fa")}${cloud(250,84,.8,"#eef3fa")}</g>`,
+()=>sky("#3a2412","#7a4a20")+`<g ${an("spin",40,0,"linear infinite")}>${Array.from({length:24},(_,i)=>`<rect x="159" y="10" width="2" height="38" fill="#ffd36b" opacity=".5" transform="rotate(${i*15} 160 60)"/>`).join("")}</g>`+glow(160,60,48)+`<circle cx="160" cy="60" r="22" fill="#fffaf0"/><path d="M160 46V74M146 60H174" stroke="#e8d9b8" stroke-width="2.5"/>`+`<path d="M138 98h44q-2 26-22 30q-20-4-22-30z" fill="#d9a72f"/><rect x="157" y="128" width="6" height="16" fill="#c7932a"/><path d="M144 150q16-8 32 0z" fill="#d9a72f"/><rect y="150" width="320" height="30" fill="#2a1a0c"/>`
+],
+dol:[
+()=>sky("#0d1530","#33406b")+stars(16,70)+`<circle cx="250" cy="40" r="16" fill="#f3efd8"/>`+glow(250,40,34)+`<path d="M0 150Q160 132 320 150V180H0Z" fill="#1a2238"/>`+[[60,150,1],[110,154,.8],[260,152,.9]].map(([x,y,s],i)=>`<g class="ob" ${an("sw",5+i,i*.6)}><g transform="translate(${x} ${y}) scale(${s})"><path d="M-3 0Q-6-20 0-34L3 0Z" fill="#3b2c22"/><ellipse cy="-42" rx="26" ry="16" fill="#2f4a3a"/><ellipse cx="-14" cy="-34" rx="14" ry="10" fill="#36573f"/></g></g>`).join("")+`<path d="M140 150q20-24 44 0z" fill="#4a4a5a"/><g ${an("fl",4)}>${glow(162,110,22,"")}<path d="M152 100h20q-2 12-10 14q-8-2-10-14z" fill="#d9a72f"/><rect x="160" y="114" width="4" height="7" fill="#c7932a"/></g>`,
+()=>sky("#2a1418","#5a2a2a")+`<g ${an("dim",6)}><path d="M140 0H180L210 170H110Z" fill="#fff0d0" opacity=".18"/></g><rect x="146" y="40" width="28" height="118" fill="#cbb9a2"/><rect x="138" y="34" width="44" height="10" fill="#e0d2bd"/><rect x="138" y="156" width="44" height="12" fill="#e0d2bd"/><path d="M146 90q14 8 28 0M146 98q14 8 28 0" stroke="#8a6a44" stroke-width="3" fill="none"/>`+Array.from({length:6},(_,i)=>`<circle cx="${110+i*20}" cy="20" r="2.5" fill="#d9534f" ${an("fall",5,i*.8,"ease-in infinite")}/>`).join(""),
+()=>sky("#1e0f14","#4a1c24")+glow(160,86,60)+`<path d="M90 180Q160 120 230 180Z" fill="#7a1f3a"/>`+`<g ${an("sw",6)}><g transform="translate(160 86)"><ellipse rx="44" ry="18" fill="none" stroke="#6b4a2a" stroke-width="6"/>${Array.from({length:18},(_,i)=>{const a=i*20*Math.PI/180;return`<path d="M${(44*Math.cos(a)).toFixed(1)} ${(18*Math.sin(a)).toFixed(1)}l${(8*Math.cos(a+.6)).toFixed(1)} ${(8*Math.sin(a+.6)).toFixed(1)}" stroke="#8a6a44" stroke-width="2"/>`}).join("")}</g></g>`,
+()=>sky("#d79a5a","#f3d2a0")+`<circle cx="270" cy="36" r="16" fill="#fff0c8"/><path d="M0 180V150Q120 150 200 100Q250 70 320 62V180Z" fill="#a8743f"/><path d="M0 162Q140 158 210 112Q256 82 320 74" stroke="#d9b07a" stroke-width="3" fill="none" stroke-dasharray="6 6"/>`+`<g style="offset-path:path('M10 150Q140 146 206 104Q252 76 300 66');offset-rotate:0deg;animation:op 12s ease-in-out infinite">${cross(0,-30,1,"#5a3a1e")}</g>`+cross(296,46,.6,"#7a5230"),
+()=>sky("#2b1030","#c4553a")+`<g ${an("dim",8)}><circle cx="160" cy="70" r="26" fill="#ffcf8a"/></g>`+glow(160,96,56)+`<path d="M0 180Q160 100 320 180Z" fill="#1c0b12"/>`+cross(160,112,1.25,"#1c0b12")+cross(100,136,.85,"#1c0b12")+cross(220,136,.85,"#1c0b12")
+],
+glo:[
+()=>sky("#ffc98a","#fff4dc")+`<g ${an("sunup",6,0,"ease-out infinite alternate")}><circle cx="250" cy="70" r="20" fill="#fff0b0"/></g><path d="M60 180Q60 70 170 70Q280 70 280 180Z" fill="#8a7a66"/><path d="M60 180Q60 70 170 70Q280 70 280 180" fill="none" stroke="#6e604f" stroke-width="3"/>`+glow(170,140,50)+`<path d="M150 180V138Q150 118 170 118Q190 118 190 138V180Z" fill="#fff6d6"/>`+`<g ${an("roll",7,0,"ease-in-out infinite alternate")}><circle cx="170" cy="150" r="30" fill="#6e604f"/><circle cx="170" cy="150" r="22" fill="none" stroke="#5a4e40" stroke-width="2"/></g><rect y="172" width="320" height="8" fill="#7a9a50"/>`,
+()=>sky("#7aa6dc","#e6f0fb")+`${cloud(80,30,1.2)}${cloud(240,24,1.4)}${cloud(160,18,1.1)}`+`<g ${an("rise",7,0,"ease-in infinite")}>${glow(160,126,30,"")}<circle cx="160" cy="126" r="9" fill="#fffbe8"/></g><path d="M0 180Q160 120 320 180Z" fill="#7aa452"/>`+[110,132,188,210].map((x,i)=>fig(x,138,["#b5875a","#8a6a9a","#5a7a9a","#a8743f"][i],"",.55)).join(""),
+()=>sky("#3a1a0a","#8a3a12")+`<g ${an("pl",4)}>${glow(160,26,40,"")}</g>${dove(160,26,1)}`+Array.from({length:12},(_,i)=>`<g ${an("dsc",5,(i*.25).toFixed(2),"ease-out infinite")}>${flame(28+i*24,64+(i%2)*14,.9)}</g>`).join("")+`<path d="M0 180V118H320V180Z" fill="#4a2410"/>${[40,100,160,220,280].map(x=>`<path d="M${x-18} 180V140Q${x} 118 ${x+18} 140V180Z" fill="#2a1408"/>`).join("")}`,
+()=>sky("#1d3a7a","#9fc0ea")+`${cloud(60,150,1.3,"#e8f0fb")}${cloud(260,156,1.2,"#e8f0fb")}`+glow(160,80,70)+`<circle cx="160" cy="80" r="30" fill="#fff3c0" opacity=".8"/>`+`<g ${an("fl",5)}>${fig(160,62,"#f4efe6","#2e5aa8",1.1)}<path d="M136 128q24 14 48 0q-6 12-24 12q-18 0-24-12z" fill="#e8e1d6"/></g>`+Array.from({length:12},(_,i)=>{const a=(200+i*12.7)*Math.PI/180;return`<circle cx="${(160+64*Math.cos(a)).toFixed(1)}" cy="${(80+64*Math.sin(a)).toFixed(1)}" r="2.5" fill="#fff" ${an("tw",2.5,(i*.2).toFixed(1))}/>`}).join(""),
+()=>sky("#0f2a66","#3f6bc0")+`<g ${an("spin",36,0,"linear infinite")}>${Array.from({length:24},(_,i)=>`<rect x="159" y="0" width="2" height="54" fill="#ffd36b" opacity=".35" transform="rotate(${i*15} 160 96)"/>`).join("")}</g>`+glow(160,96,60)+fig(160,96,"#f4efe6","#2e5aa8",1.1)+`<g ${an("dsc",6,0,"ease-out infinite")}><path d="M144 82l4-14 6 8 6-12 6 12 6-8 4 14z" fill="#f2c94c" stroke="#d9a72f"/></g>`+Array.from({length:12},(_,i)=>{const a=(i*30)*Math.PI/180;return`<circle cx="${(160+40*Math.cos(a)).toFixed(1)}" cy="${(74+22*Math.sin(a)).toFixed(1)}" r="2.4" fill="#fff" ${an("tw",2.5,(i*.2).toFixed(1))}/>`}).join("")
+]};
+const scene=(k,i,name)=>`<figure class="scene"><svg class="an" viewBox="0 0 320 180" role="img" aria-label="${name}" preserveAspectRatio="xMidYMid slice">${SC[k][i]()}</svg></figure>`;
+
 const DAYS=["Domingo","Lunes","Martes","Miércoles","Jueves","Viernes","Sábado"];
 const BYDAY=["glo","goz","dol","glo","lum","dol","goz"];
 const ORD=["Primer","Segundo","Tercer","Cuarto","Quinto"];
@@ -399,7 +466,7 @@ const fraseHTML=`«${fr[0]}» <small>— ${fr[1]}</small>`;
 function body(s){
  switch(s.k){
   case"mist":{const [n,f,R3]=M[st.set].l[s.d];const [q,c,r]=R3[RI];
-   return`<p class="myst">${n}</p><div class="quote"><p>«${q}»</p><p class="cite">${c}</p></div><p class="lbl">Para meditar</p><p>${r}</p><p class="fruto">Fruto del misterio: ${f}.</p>`}
+   return`${scene(st.set,s.d,n)}<p class="myst">${n}</p><div class="quote"><p>«${q}»</p><p class="cite">${c}</p></div><p class="lbl">Para meditar</p><p>${r}</p><p class="fruto">Fruto del misterio: ${f}.</p>`}
   case"gloria":{let h=T("gloria");
    if(!s.ini&&st.fat)h+=`<hr><p class="lbl">Oración de Fátima</p>`+T("fatima");
    if(!s.ini&&st.jacs.length)h+=`<hr><p class="lbl">Jaculatorias</p>`+st.jacs.slice().sort().map(i=>`<p>${JAC[i]}</p>`).join("");
