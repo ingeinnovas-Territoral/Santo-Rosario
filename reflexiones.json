@@ -1,89 +1,575 @@
 {
   "nota": "Reflexiones del Santo Rosario por fecha (hora de Colombia). Cada día trae los 5 misterios que tocan ese día: set = goz (lunes y sábado), dol (martes y viernes), glo (miércoles y domingo), lum (jueves). Cada misterio: q = cita bíblica, c = referencia, r = meditación. Nunca se repite una reflexión ni una cita del mismo misterio.",
   "dias": {
-    "2026-12-02": {"set": "glo", "m": [
-      {"q": "Yo soy la resurrección y la vida: el que cree en mí, aunque muera, vivirá.", "c": "Jn 11, 25", "r": "El sepulcro vacío no es solo un recuerdo: es una promesa que te alcanza hoy. Todo lo que en ti parece muerto —una relación herida, una esperanza cansada, una fe que se apagó— puede escuchar la voz de Cristo que dice: ¡levántate! Deja que el Resucitado toque precisamente lo que más te duele."},
-      {"q": "Voy a prepararles un lugar.", "c": "Jn 14, 2", "r": "Jesús no se va para alejarse, sino para abrir camino. En el corazón del Padre hay un sitio con tu nombre. Esa certeza cambia la manera de vivir: los afanes pesan menos y el amor pesa más. Pregúntate hoy si tus decisiones te acercan a esa casa que Él te prepara."},
-      {"q": "Recibirán la fuerza del Espíritu Santo que vendrá sobre ustedes, y serán mis testigos.", "c": "Hch 1, 8", "r": "El Espíritu no llega solo para consolarnos, sino para enviarnos. La misma fuerza que llevó a los apóstoles por el mundo quiere mover tus manos y tus palabras. Pídele valor para hablar de Dios con sencillez allí donde estás: en tu casa, en tu trabajo, con tus amigos."},
-      {"q": "Lo que ni el ojo vio, ni el oído oyó, Dios lo ha preparado para los que lo aman.", "c": "1 Co 2, 9", "r": "En María llevada al cielo vemos cumplido lo que nadie puede imaginar. Tu cuerpo, tu historia, tus cansancios: nada de lo que eres será olvidado por Dios. Mira hoy a la Madre glorificada y deja que su destino te recuerde el tuyo: estás hecho para la gloria."},
-      {"q": "El que se humilla será enaltecido.", "c": "Lc 14, 11", "r": "La corona de María es el fruto de una vida escondida, sencilla y entregada. Dios exalta a los humildes, no a los que se buscan a sí mismos. Pídele a la Reina del cielo que te enseñe a servir sin ruido, sabiendo que el Padre, que ve en lo secreto, te recompensará."}
-    ]},
-    "2026-12-03": {"set": "lum", "m": [
-      {"q": "Por el bautismo fuimos sepultados con él en la muerte, para que también nosotros llevemos una vida nueva.", "c": "Rm 6, 4", "r": "El agua del Jordán anuncia el agua de tu bautismo. Ese día comenzaste una vida nueva que no depende de tus fuerzas, sino de la gracia. Cuando te sientas viejo por dentro, cansado de tus mismas caídas, recuerda que en ti habita una vida que siempre puede empezar de nuevo."},
-      {"q": "Así comenzó Jesús sus signos en Caná de Galilea; manifestó su gloria y sus discípulos creyeron en él.", "c": "Jn 2, 11", "r": "El primer milagro de Jesús sucede en una fiesta de familia, para salvar la alegría de unos novios. A Dios le importan tus alegrías, no solo tus problemas. Invítalo a tu hogar, a tu noviazgo, a tus proyectos: donde Él entra, el amor no se acaba."},
-      {"q": "Busquen primero el Reino de Dios y su justicia, y todo lo demás se les dará por añadidura.", "c": "Mt 6, 33", "r": "Vivimos ocupados en mil cosas necesarias y a veces olvidamos la única que lo ordena todo. Jesús no desprecia tus preocupaciones: te enseña el orden del corazón. Pon hoy a Dios primero —en tu tiempo, en tus decisiones, en tu dinero— y verás cómo lo demás encuentra su lugar."},
-      {"q": "Su rostro resplandecía como el sol y sus vestidos se volvieron blancos como la luz.", "c": "Mt 17, 2", "r": "Por un instante, los discípulos ven quién es realmente Jesús. También en ti hay una luz que el pecado oscurece pero no apaga. La oración es el monte donde Dios va transfigurando, poco a poco, lo que eres. No te canses de subir."},
-      {"q": "Yo soy el pan vivo bajado del cielo; el que coma de este pan vivirá para siempre.", "c": "Jn 6, 51", "r": "Nuestra hambre más profunda no se sacia con cosas. Jesús se hace pan para llenar lo que nadie más puede llenar. Cada comunión es un encuentro de amor: prepárate para la próxima con el deseo de quien espera a alguien muy querido."}
-    ]},
-    "2026-12-04": {"set": "dol", "m": [
-      {"q": "Lleno de angustia, oraba con más insistencia, y su sudor era como gotas de sangre que caían hasta el suelo.", "c": "Lc 22, 44", "r": "En la noche más oscura, Jesús ora más, no menos. Cuando la angustia aprieta, la tentación es dejar de rezar; Él nos enseña lo contrario. Si hoy cargas una preocupación grande, no la guardes solo: llévala a la oración, aunque solo alcances a decir «Padre»."},
-      {"q": "Ofrecí la espalda a los que me golpeaban.", "c": "Is 50, 6", "r": "Jesús no se defiende: se ofrece. En cada golpe recibe el peso de nuestras culpas, y lo recibe con amor. Contemplarlo nos cura del orgullo que quiere tener siempre la razón. Pídele la gracia de soportar con paciencia las pequeñas injusticias del día, uniéndolas a las suyas."},
-      {"q": "Jesús salió afuera, llevando la corona de espinas y el manto de púrpura.", "c": "Jn 19, 5", "r": "Burlado como un rey de mentira, Jesús es el verdadero Rey que reina amando. Su corona de espinas desenmascara nuestras coronas de vanidad. Entrégale hoy aquello de lo que más te enorgulleces y pídele que sea Él quien reine en tus pensamientos."},
-      {"q": "Mi yugo es suave y mi carga ligera.", "c": "Mt 11, 30", "r": "Jesús carga la cruz más pesada de la historia para que nuestras cruces sean llevaderas. No te promete un camino sin peso, sino su compañía bajo el madero. Cuando sientas que no puedes más, imagínalo a tu lado, hombro con hombro, cargando contigo."},
-      {"q": "Hoy estarás conmigo en el paraíso.", "c": "Lc 23, 43", "r": "Al ladrón arrepentido le bastó una mirada de fe para recibir la promesa más grande. Nunca es tarde para volver a Dios. Desde la cruz, Jesús sigue abriendo las puertas del paraíso a quien se las pide con humildad. Pide hoy por los que están lejos de Él."}
-    ]},
-    "2026-12-05": {"set": "goz", "m": [
-      {"q": "El Espíritu Santo vendrá sobre ti y el poder del Altísimo te cubrirá con su sombra.", "c": "Lc 1, 35", "r": "María no tuvo que entenderlo todo para confiar: le bastó saber que no estaría sola. El Espíritu Santo la cubrió como una nube protectora. Hay cosas en tu vida que superan tus fuerzas; deja que la sombra del Altísimo te cubra también a ti."},
-      {"q": "Ha mirado la humildad de su esclava.", "c": "Lc 1, 48", "r": "Dios no se fija en los grandes títulos, sino en los corazones pequeños. María canta porque se sabe mirada con amor. Hoy, en lo escondido de tu día, Dios también te mira. Déjate mirar por Él, y deja que esa mirada te enseñe a mirar con ternura a los demás."},
-      {"q": "Y la Palabra se hizo carne y habitó entre nosotros.", "c": "Jn 1, 14", "r": "Dios no se quedó lejos dando órdenes desde el cielo: vino a vivir nuestra vida. Conoció el frío, la pobreza, el cansancio y la ternura de una madre. Nada de lo humano le es ajeno. Cuéntale hoy tus cosas como se le cuentan a alguien que de verdad entiende."},
-      {"q": "Ahora, Señor, según tu palabra, puedes dejar que tu siervo muera en paz.", "c": "Lc 2, 29", "r": "Simeón tiene al Niño en brazos y ya no necesita nada más. La verdadera paz no viene de tenerlo todo resuelto, sino de tener a Dios cerca. Pide hoy ese descanso del alma que solo da la presencia de Jesús."},
-      {"q": "Bajó con ellos a Nazaret y siguió sujeto a ellos.", "c": "Lc 2, 51", "r": "El Hijo de Dios aprende a obedecer en una casa sencilla. La familia es la primera escuela de santidad: allí se aprende a ceder, a perdonar y a servir. Pide por tu familia de hoy y por la que estás llamado a formar, para que sea un pequeño Nazaret."}
-    ]},
-    "2026-12-06": {"set": "glo", "m": [
-      {"q": "La paz esté con ustedes.", "c": "Jn 20, 19", "r": "El Resucitado no llega con reproches para los que huyeron, sino con paz. Así trata Jesús nuestras infidelidades: muestra sus llagas y ofrece paz. Recibe hoy esa paz y llévala a quien tú también necesitas perdonar."},
-      {"q": "Mientras los bendecía, se separó de ellos y fue llevado al cielo.", "c": "Lc 24, 51", "r": "Lo último que hace Jesús en la tierra es bendecir. Sus manos alzadas sobre los discípulos siguen extendidas sobre ti. Vive hoy bajo esa bendición, y sé tú también bendición para otros con tus palabras."},
-      {"q": "Vieron aparecer unas lenguas como de fuego, que se repartieron y se posaron sobre cada uno de ellos.", "c": "Hch 2, 3", "r": "El fuego del Espíritu se reparte y se posa sobre cada uno, con nombre propio. Dios no ama en serie: te ama a ti. Hay un don que el Espíritu te ha dado para el bien de otros; pídele luz para descubrirlo y valor para ponerlo a trabajar."},
-      {"q": "¿Quién es esta que surge como la aurora, bella como la luna, radiante como el sol?", "c": "Ct 6, 10", "r": "La Iglesia ve en María la aurora de una humanidad nueva. Su belleza es la de una criatura totalmente abierta a Dios. Contemplarla despierta en nosotros la nostalgia del cielo. Pídele que ilumine tus noches, como la aurora anuncia el día."},
-      {"q": "Tú eres la gloria de Jerusalén, tú la alegría de Israel, tú el orgullo de nuestra raza.", "c": "Jdt 15, 9", "r": "La Iglesia aplica a María estas palabras de alabanza: ella es el orgullo de nuestra raza. Su corona no la aleja de nosotros; la hace más Madre. Confíale hoy tus intenciones con la seguridad de quien habla con una Reina que es, ante todo, Madre."}
-    ]},
-    "2026-12-07": {"set": "goz", "m": [
-      {"q": "No temas, María, porque Dios te ha favorecido.", "c": "Lc 1, 30", "r": "El ángel conoce el temblor de una joven ante algo demasiado grande, y por eso empieza quitando el miedo. Tal vez tú también estás ante una decisión que te asusta: un trabajo, un compromiso, un paso en tu vocación. Dios no te pide valentía de héroe, sino confianza de hijo. En esta noche de velitas, enciende una luz y entrégale ese temor por su nombre."},
-      {"q": "En aquellos días, María partió y fue sin demora a un pueblo de la montaña de Judá.", "c": "Lc 1, 39", "r": "María sube a la montaña llevando en su seno al Salvador, y lo hace para acompañar a una mujer anciana en su embarazo. El amor verdadero no calcula la distancia ni el cansancio del camino. Piensa en los mayores de tu familia: abuelos, tíos, vecinos que esperan una visita que nunca llega. Esta semana, sube tú también tu montaña y ve a verlos."},
-      {"q": "Fueron rápidamente y encontraron a María, a José y al recién nacido acostado en el pesebre.", "c": "Lc 2, 16", "r": "Los primeros en llegar a Belén son pastores que velaban de noche, gente sencilla y mal mirada. Dios se revela primero a los que trabajan mientras otros duermen. Recuerda hoy a quienes cumplen turnos de noche: vigilantes, enfermeras, conductores, madres que no descansan. Pide que también ellos escuchen el anuncio de los ángeles, y trátalos con especial gratitud."},
-      {"q": "Se puso a dar gracias a Dios y hablaba acerca del niño a todos los que esperaban la redención de Jerusalén.", "c": "Lc 2, 38", "r": "Ana era viuda y anciana, y había pasado años sirviendo a Dios con ayunos y oraciones. Su larga espera no la amargó: la volvió capaz de reconocer al Niño. La vejez vivida en oración es un tesoro para la Iglesia. Agradece hoy la fe de tus abuelos, pide por los ancianos que están solos y aprende de ellos a esperar sin cansarte."},
-      {"q": "Al tercer día, lo hallaron en el Templo, sentado en medio de los doctores de la Ley, escuchándolos y haciéndoles preguntas.", "c": "Lc 2, 46", "r": "Jesús, que es la Sabiduría misma, escucha y pregunta. No tengas miedo de las preguntas sobre tu fe: buscadas con humildad, te llevan más hondo en el misterio de Dios. Si en tu casa hay jóvenes con dudas, no los regañes; escúchalos como escuchaban aquellos maestros. Busca esta semana una respuesta en el Catecismo o en un sacerdote de confianza."}
-    ]},
-    "2026-12-08": {"set": "dol", "m": [
-      {"q": "Entonces se le apareció un ángel del cielo que lo reconfortaba.", "c": "Lc 22, 43", "r": "Ni siquiera Jesús quiso atravesar solo su agonía, y el Padre le envió consuelo. Dios no siempre quita la prueba, pero nunca deja de dar la fuerza para vivirla. Recuerda a las personas que han sido ángeles para ti en tus noches difíciles y da gracias por ellas. Luego pregúntate a quién puedes reconfortar hoy con una palabra o una presencia."},
-      {"q": "Pilato, queriendo contentar a la multitud, después de haberlo hecho azotar, lo entregó para que fuera crucificado.", "c": "Mc 15, 15", "r": "Pilato sabía que Jesús era inocente, pero prefirió quedar bien con la multitud. Los azotes de Cristo nacen también de la cobardía de quien calla para no perder su puesto. Pide valor para obrar según tu conciencia aunque te cueste la aprobación de otros: en el trabajo, entre tus amigos, en las redes. Que hoy no entregues a nadie por miedo al qué dirán."},
-      {"q": "Lo vistieron con un manto de púrpura, hicieron una corona de espinas y se la colocaron.", "c": "Mc 15, 17", "r": "Los soldados convierten el dolor de Jesús en espectáculo y diversión. Cuántas veces la burla se esconde en un chiste, un apodo o un comentario que hiere. Jesús recibe en su cabeza todas esas espinas que lanzamos con la lengua. Pide perdón por las palabras que han lastimado a otros y proponte hoy no reírte nunca a costa de nadie."},
-      {"q": "Hijas de Jerusalén, no lloren por mí; lloren más bien por ustedes y por sus hijos.", "c": "Lc 23, 28", "r": "Agotado bajo la cruz, Jesús todavía se detiene a consolar a unas mujeres que lloran. Su sufrimiento no lo encierra en sí mismo. A las madres que se angustian por el rumbo de sus hijos, Él les enseña a convertir las lágrimas en oración y en esperanza. Pon hoy en su corazón a cada hijo que te preocupa, nombrándolo uno por uno."},
-      {"q": "Junto a la cruz de Jesús estaba su madre.", "c": "Jn 19, 25", "r": "En la fiesta de la Inmaculada, contempla a la Purísima de pie junto a la cruz. No pudo evitar el dolor de su Hijo, pero no se fue. Su corazón sin pecado fue también el más traspasado. Hay sufrimientos que no puedes resolver, solo acompañar. Pide a María la gracia de quedarte junto a quienes padecen, sin huir y sin discursos."}
-    ]},
-    "2026-12-09": {"set": "glo", "m": [
-      {"q": "No teman; avisen a mis hermanos que vayan a Galilea, y allí me verán.", "c": "Mt 28, 10", "r": "El Resucitado no cita a sus amigos en un lugar extraordinario, sino en Galilea, donde se conocieron, entre redes y barcas. Allí, en lo cotidiano, lo verán. Jesús vivo te espera también en tu Galilea: la cocina, la oficina, la obra, el salón de clase. Hoy, en medio de tus tareas de siempre, detente un momento y dile: sé que estás aquí."},
-      {"q": "Dicho esto, lo vieron elevarse, y una nube lo ocultó de la vista de ellos.", "c": "Hch 1, 9", "r": "La nube esconde a Jesús, pero no lo aleja. Lo que los ojos dejan de ver, la fe lo sigue tocando. Muchas familias conocen el dolor de la separación: hijos que emigraron, padres lejanos, seres queridos que partieron. Cristo, sentado a la derecha del Padre, une lo que la distancia separa. Ofrece hoy una oración por los tuyos que están lejos."},
-      {"q": "Se congregó la multitud, y cada uno los oía hablar en su propia lengua.", "c": "Hch 2, 6", "r": "En Pentecostés el Espíritu no borra las diferencias: hace que se entiendan. Babel dispersó; el Espíritu reúne. En tu casa también se hablan lenguas distintas: la del adolescente, la del abuelo, la del esposo cansado. Pide al Espíritu Santo el don de escuchar hasta comprender, y busca hoy una conversación pendiente con alguien a quien te cuesta entender."},
-      {"q": "Se abrió el Templo de Dios que está en el cielo, y quedó a la vista el Arca de su Alianza.", "c": "Ap 11, 19", "r": "La Iglesia llama a María Arca de la Alianza, porque llevó en su seno a la Palabra de Dios hecha carne. Por eso su cuerpo no conoció la corrupción del sepulcro. También tu cuerpo es templo y está destinado a la resurrección. Trátalo con respeto y pureza, y mira con la misma dignidad el cuerpo de los demás, sobre todo el de los enfermos."},
-      {"q": "Bendita seas, hija, por el Dios Altísimo, más que todas las mujeres de la tierra.", "c": "Jdt 13, 18", "r": "Judit salvó a su pueblo con fe y valentía, y la Iglesia ve en ella una figura de María, Reina y bendita entre las mujeres. Su corona honra a todas las mujeres que sostienen la vida con su entrega silenciosa. Pide hoy por las madres cabeza de hogar, por las campesinas y las trabajadoras, y agradece a una mujer concreta lo que ha hecho por ti."}
-    ]},
-    "2026-12-10": {"set": "lum", "m": [
-      {"q": "Este es el Cordero de Dios, que quita el pecado del mundo.", "c": "Jn 1, 29", "r": "Juan Bautista tenía discípulos y fama, pero su alegría era señalar a otro. Toda su misión cabe en un dedo que apunta a Jesús. Padres, padrinos y catequistas tienen esa misma tarea: no atar a nadie a sí mismos, sino llevarlo a Cristo. Recuerda hoy a tus padrinos de bautismo, reza por ellos y piensa cómo puedes señalar a Jesús con tu vida."},
-      {"q": "Jesús dijo a los sirvientes: «Llenen de agua estas tinajas». Y las llenaron hasta el borde.", "c": "Jn 2, 7", "r": "Los sirvientes no entienden para qué sirve tanta agua, pero obedecen y llenan las tinajas hasta el borde. Jesús hizo el milagro con el trabajo generoso de ellos. Dios cuenta con tu esfuerzo, aunque parezca humilde y repetitivo. Haz hoy tu trabajo completo, sin dejarlo a medias, y ofrécelo para que el Señor lo convierta en vino nuevo."},
-      {"q": "El Espíritu del Señor está sobre mí... Él me envió a llevar la Buena Noticia a los pobres.", "c": "Lc 4, 18", "r": "Jesús inaugura su misión en la sinagoga de Nazaret proclamando una noticia buena para los pobres, los cautivos y los que sufren. El Reino no es una idea: tiene rostro de vecino necesitado, de preso olvidado, de enfermo sin visita. Convertirse es también abrir los ojos a ellos. Elige esta semana un gesto concreto de caridad con alguien que no podrá devolvértelo."},
-      {"q": "Hablaban de su partida, que iba a cumplirse en Jerusalén.", "c": "Lc 9, 31", "r": "En medio de la luz, Moisés y Elías conversan con Jesús sobre su Pasión. La gloria y la cruz no están separadas: el Tabor prepara para el Calvario. Si hoy atraviesas una enfermedad, una pérdida o un fracaso, recuerda que tu historia también va hacia la luz. Pide al Señor que te deje ver un destello de su gloria para no desfallecer."},
-      {"q": "Cada vez que coman este pan y beban esta copa, proclamarán la muerte del Señor hasta que él vuelva.", "c": "1 Co 11, 26", "r": "En cada Misa la Iglesia hace presente el sacrificio de Cristo y, a la vez, mira hacia adelante, esperando su venida. En este Adviento, la Eucaristía es la mejor manera de preparar la Navidad: Jesús, que vendrá en gloria, ya viene hoy al altar. No faltes a la Misa del domingo, y llega unos minutos antes para recibirlo con el corazón despierto."}
-    ]},
-    "2026-12-11": {"set": "dol", "m": [
-      {"q": "Judas, ¿con un beso entregas al Hijo del hombre?", "c": "Lc 22, 48", "r": "En el huerto, la traición llega con un gesto de cariño. Jesús no responde con odio: todavía llama a Judas por su nombre y le da una oportunidad de volver. Quizá cargas la herida de alguien en quien confiabas. Quizá también tú has fallado a quien te quería. Pide hoy un corazón que no se endurezca y la humildad de reparar tus propias traiciones."},
-      {"q": "Él soportaba nuestros sufrimientos y cargaba con nuestras dolencias.", "c": "Is 53, 4", "r": "Bajo los azotes, Jesús hace suyo el dolor de todo cuerpo enfermo. Nadie que sufre en una cama de hospital está fuera de su compasión. Si cuidas a un enfermo, tus manos cansadas tocan la carne de Cristo. Ofrece hoy tus dolencias, grandes o pequeñas, por los enfermos que no tienen quien los acompañe, y visita o llama a alguno de ellos."},
-      {"q": "Le golpeaban la cabeza con una caña, lo escupían y, doblando la rodilla, le rendían homenaje.", "c": "Mc 15, 19", "r": "Los soldados se arrodillan ante Jesús, pero es una reverencia vacía, llena de desprecio. Este misterio desenmascara una religiosidad de puras apariencias: gestos piadosos con el corazón lejos. Pregúntate si en tus genuflexiones y en tu oración hay un corazón presente o solo un cuerpo que repite. Pide que cada vez que te arrodilles ante el Señor lo adores de verdad como tu Rey."},
-      {"q": "Fijos los ojos en Jesús... que soportó la cruz sin miedo a la ignominia.", "c": "Heb 12, 2", "r": "Hay cruces que no duran un día, sino años: una enfermedad crónica, un hijo difícil, un matrimonio que atraviesa la aridez, una deuda que no se acaba. Jesús caminó hasta el final sin apartar la mirada del Padre. El secreto de la perseverancia es no mirar solo el peso, sino a Él. Pide hoy constancia para dar un paso más con los ojos puestos en Cristo."},
-      {"q": "Uno de los soldados le atravesó el costado con la lanza, y en seguida brotó sangre y agua.", "c": "Jn 19, 34", "r": "Del costado abierto de Cristo nacen los sacramentos: el agua del bautismo y la sangre de la Eucaristía. Los Padres de la Iglesia vieron allí nacer a la Iglesia, como Eva del costado de Adán. Ese corazón traspasado sigue abierto para ti, aunque te sientas indigno. Acércate pronto a la confesión y entra por esa herida de misericordia."}
-    ]},
-    "2026-12-12": {"set": "goz", "m": [
-      {"q": "Concebirás y darás a luz un hijo, y le pondrás por nombre Jesús.", "c": "Lc 1, 31", "r": "La salvación del mundo comenzó como una vida diminuta, escondida en el seno de María. Desde ese instante, toda vida humana lleva una dignidad sagrada. Pide hoy por las mujeres embarazadas, especialmente por las que tienen miedo o están solas, y por los niños por nacer. Y pronuncia con amor el nombre de Jesús, el nombre que el ángel trajo del cielo."},
-      {"q": "María permaneció con Isabel unos tres meses y luego regresó a su casa.", "c": "Lc 1, 56", "r": "María no hizo una visita de cortesía: se quedó tres meses, hasta que la ayuda ya no hizo falta. Hoy, fiesta de Nuestra Señora de Guadalupe, recordamos que sigue visitando a sus hijos, como visitó a Juan Diego en el Tepeyac: «¿No estoy yo aquí, que soy tu madre?». Pídele constancia en el servicio y acompaña a alguien sin prisa por irte."},
-      {"q": "Al entrar en la casa, encontraron al niño con María, su madre, y postrándose, le rindieron homenaje.", "c": "Mt 2, 11", "r": "Los magos vinieron de lejos, siguiendo una estrella, y al encontrar al Niño se postraron. Dios atrae a los que buscan con sinceridad, aunque vengan de caminos distintos. Ofrécele, como ellos, lo mejor que tienes: tu tiempo, tu talento, tu adoración. Y pide por los que buscan la verdad sin saber todavía que es Jesús, para que encuentren su estrella."},
-      {"q": "Conducido por el mismo Espíritu, fue al Templo.", "c": "Lc 2, 27", "r": "Simeón llegó al Templo en el momento justo porque se dejó llevar por el Espíritu Santo. Las inspiraciones de Dios suelen ser suaves: un impulso de llamar a alguien, de rezar, de pedir perdón. Quien las sigue se encuentra con Cristo. Pide un corazón atento a esos toques interiores, y obedece hoy la primera buena inspiración que te venga."},
-      {"q": "Ellos no comprendieron lo que les decía.", "c": "Lc 2, 50", "r": "Ni María ni José, tan santos, comprendieron en ese momento la respuesta de Jesús. No entender no es falta de fe; es parte del camino. A veces no comprendes los caminos de Dios, o las decisiones de un hijo, de tu pareja, de un amigo. Pide la paciencia de María, que no exige explicaciones inmediatas y espera con amor a que llegue la luz."}
-    ]},
-    "2026-12-13": {"set": "glo", "m": [
-      {"q": "No seas incrédulo, sino hombre de fe. Tomás respondió: «¡Señor mío y Dios mío!».", "c": "Jn 20, 27-28", "r": "Tomás no estaba con la comunidad cuando llegó Jesús, y su fe se debilitó en la soledad. Ocho días después, ya reunido con los otros, recibe la visita del Señor. La fe se cuida acompañada: en la parroquia, en un grupo, en la familia que reza unida. Si dudas, no te aísles. Repite hoy, ante la Hostia consagrada: ¡Señor mío y Dios mío!"},
-      {"q": "Él puede salvar en forma definitiva a los que se acercan a Dios por su intermedio, ya que vive eternamente para interceder por ellos.", "c": "Heb 7, 25", "r": "Jesús no subió al cielo para descansar de nosotros. Allí, con su humanidad glorificada y sus llagas, intercede sin cesar ante el Padre. Cuando tu oración te parezca pobre o distraída, únela a la suya: Él completa lo que te falta. Termina hoy cada petición diciendo «por Jesucristo nuestro Señor», sabiendo que Él mismo la presenta."},
-      {"q": "El fruto del Espíritu es: amor, alegría y paz, magnanimidad, afabilidad, bondad y confianza, mansedumbre y temperancia.", "c": "Gál 5, 22-23", "r": "Al Espíritu Santo se le reconoce por sus frutos. No hace falta un milagro para ver que actúa: basta una paciencia que antes no tenías, una alegría que resiste, una bondad que sorprende. Mira cuál de estos frutos le falta hoy a tu vida, a tu trabajo, a tu manera de tratar a los tuyos, y pídeselo con humildad al Espíritu."},
-      {"q": "Levántate, amada mía, hermosa mía, y ven. Porque ya pasó el invierno.", "c": "Ct 2, 10-11", "r": "La Iglesia escucha aquí a Dios que llama a María a la primavera eterna del cielo. Su Asunción anuncia que los inviernos de la historia y del alma no son para siempre. Si atraviesas una temporada fría y larga de duelo, soledad o cansancio, mira a la Madre glorificada y pídele que te ayude a creer en la primavera que Dios te prepara."},
-      {"q": "Toda espléndida, la hija del rey va adentro, con vestidos bordados en oro.", "c": "Sal 45, 14", "r": "La belleza de la Reina no está en el oro del vestido, sino en su interior: una gracia sin mancha y un corazón totalmente de Dios. En un mundo que mide el valor por la apariencia, las fotos y los seguidores, María te recuerda dónde está la verdadera dignidad. Cuida hoy tu vida interior tanto como tu imagen, y regala tiempo a la oración silenciosa."}
-    ]}
+    "2026-12-02": {
+      "set": "glo",
+      "m": [
+        {
+          "q": "Yo soy la resurrección y la vida: el que cree en mí, aunque muera, vivirá.",
+          "c": "Jn 11, 25",
+          "r": "El sepulcro vacío no es solo un recuerdo: es una promesa que te alcanza hoy. Todo lo que en ti parece muerto —una relación herida, una esperanza cansada, una fe que se apagó— puede escuchar la voz de Cristo que dice: ¡levántate! Deja que el Resucitado toque precisamente lo que más te duele."
+        },
+        {
+          "q": "Voy a prepararles un lugar.",
+          "c": "Jn 14, 2",
+          "r": "Jesús no se va para alejarse, sino para abrir camino. En el corazón del Padre hay un sitio con tu nombre. Esa certeza cambia la manera de vivir: los afanes pesan menos y el amor pesa más. Pregúntate hoy si tus decisiones te acercan a esa casa que Él te prepara."
+        },
+        {
+          "q": "Recibirán la fuerza del Espíritu Santo que vendrá sobre ustedes, y serán mis testigos.",
+          "c": "Hch 1, 8",
+          "r": "El Espíritu no llega solo para consolarnos, sino para enviarnos. La misma fuerza que llevó a los apóstoles por el mundo quiere mover tus manos y tus palabras. Pídele valor para hablar de Dios con sencillez allí donde estás: en tu casa, en tu trabajo, con tus amigos."
+        },
+        {
+          "q": "Lo que ni el ojo vio, ni el oído oyó, Dios lo ha preparado para los que lo aman.",
+          "c": "1 Co 2, 9",
+          "r": "En María llevada al cielo vemos cumplido lo que nadie puede imaginar. Tu cuerpo, tu historia, tus cansancios: nada de lo que eres será olvidado por Dios. Mira hoy a la Madre glorificada y deja que su destino te recuerde el tuyo: estás hecho para la gloria."
+        },
+        {
+          "q": "El que se humilla será enaltecido.",
+          "c": "Lc 14, 11",
+          "r": "La corona de María es el fruto de una vida escondida, sencilla y entregada. Dios exalta a los humildes, no a los que se buscan a sí mismos. Pídele a la Reina del cielo que te enseñe a servir sin ruido, sabiendo que el Padre, que ve en lo secreto, te recompensará."
+        }
+      ]
+    },
+    "2026-12-03": {
+      "set": "lum",
+      "m": [
+        {
+          "q": "Por el bautismo fuimos sepultados con él en la muerte, para que también nosotros llevemos una vida nueva.",
+          "c": "Rm 6, 4",
+          "r": "El agua del Jordán anuncia el agua de tu bautismo. Ese día comenzaste una vida nueva que no depende de tus fuerzas, sino de la gracia. Cuando te sientas viejo por dentro, cansado de tus mismas caídas, recuerda que en ti habita una vida que siempre puede empezar de nuevo."
+        },
+        {
+          "q": "Así comenzó Jesús sus signos en Caná de Galilea; manifestó su gloria y sus discípulos creyeron en él.",
+          "c": "Jn 2, 11",
+          "r": "El primer milagro de Jesús sucede en una fiesta de familia, para salvar la alegría de unos novios. A Dios le importan tus alegrías, no solo tus problemas. Invítalo a tu hogar, a tu noviazgo, a tus proyectos: donde Él entra, el amor no se acaba."
+        },
+        {
+          "q": "Busquen primero el Reino de Dios y su justicia, y todo lo demás se les dará por añadidura.",
+          "c": "Mt 6, 33",
+          "r": "Vivimos ocupados en mil cosas necesarias y a veces olvidamos la única que lo ordena todo. Jesús no desprecia tus preocupaciones: te enseña el orden del corazón. Pon hoy a Dios primero —en tu tiempo, en tus decisiones, en tu dinero— y verás cómo lo demás encuentra su lugar."
+        },
+        {
+          "q": "Su rostro resplandecía como el sol y sus vestidos se volvieron blancos como la luz.",
+          "c": "Mt 17, 2",
+          "r": "Por un instante, los discípulos ven quién es realmente Jesús. También en ti hay una luz que el pecado oscurece pero no apaga. La oración es el monte donde Dios va transfigurando, poco a poco, lo que eres. No te canses de subir."
+        },
+        {
+          "q": "Yo soy el pan vivo bajado del cielo; el que coma de este pan vivirá para siempre.",
+          "c": "Jn 6, 51",
+          "r": "Nuestra hambre más profunda no se sacia con cosas. Jesús se hace pan para llenar lo que nadie más puede llenar. Cada comunión es un encuentro de amor: prepárate para la próxima con el deseo de quien espera a alguien muy querido."
+        }
+      ]
+    },
+    "2026-12-04": {
+      "set": "dol",
+      "m": [
+        {
+          "q": "Lleno de angustia, oraba con más insistencia, y su sudor era como gotas de sangre que caían hasta el suelo.",
+          "c": "Lc 22, 44",
+          "r": "En la noche más oscura, Jesús ora más, no menos. Cuando la angustia aprieta, la tentación es dejar de rezar; Él nos enseña lo contrario. Si hoy cargas una preocupación grande, no la guardes solo: llévala a la oración, aunque solo alcances a decir «Padre»."
+        },
+        {
+          "q": "Ofrecí la espalda a los que me golpeaban.",
+          "c": "Is 50, 6",
+          "r": "Jesús no se defiende: se ofrece. En cada golpe recibe el peso de nuestras culpas, y lo recibe con amor. Contemplarlo nos cura del orgullo que quiere tener siempre la razón. Pídele la gracia de soportar con paciencia las pequeñas injusticias del día, uniéndolas a las suyas."
+        },
+        {
+          "q": "Jesús salió afuera, llevando la corona de espinas y el manto de púrpura.",
+          "c": "Jn 19, 5",
+          "r": "Burlado como un rey de mentira, Jesús es el verdadero Rey que reina amando. Su corona de espinas desenmascara nuestras coronas de vanidad. Entrégale hoy aquello de lo que más te enorgulleces y pídele que sea Él quien reine en tus pensamientos."
+        },
+        {
+          "q": "Mi yugo es suave y mi carga ligera.",
+          "c": "Mt 11, 30",
+          "r": "Jesús carga la cruz más pesada de la historia para que nuestras cruces sean llevaderas. No te promete un camino sin peso, sino su compañía bajo el madero. Cuando sientas que no puedes más, imagínalo a tu lado, hombro con hombro, cargando contigo."
+        },
+        {
+          "q": "Hoy estarás conmigo en el paraíso.",
+          "c": "Lc 23, 43",
+          "r": "Al ladrón arrepentido le bastó una mirada de fe para recibir la promesa más grande. Nunca es tarde para volver a Dios. Desde la cruz, Jesús sigue abriendo las puertas del paraíso a quien se las pide con humildad. Pide hoy por los que están lejos de Él."
+        }
+      ]
+    },
+    "2026-12-05": {
+      "set": "goz",
+      "m": [
+        {
+          "q": "El Espíritu Santo vendrá sobre ti y el poder del Altísimo te cubrirá con su sombra.",
+          "c": "Lc 1, 35",
+          "r": "María no tuvo que entenderlo todo para confiar: le bastó saber que no estaría sola. El Espíritu Santo la cubrió como una nube protectora. Hay cosas en tu vida que superan tus fuerzas; deja que la sombra del Altísimo te cubra también a ti."
+        },
+        {
+          "q": "Ha mirado la humildad de su esclava.",
+          "c": "Lc 1, 48",
+          "r": "Dios no se fija en los grandes títulos, sino en los corazones pequeños. María canta porque se sabe mirada con amor. Hoy, en lo escondido de tu día, Dios también te mira. Déjate mirar por Él, y deja que esa mirada te enseñe a mirar con ternura a los demás."
+        },
+        {
+          "q": "Y la Palabra se hizo carne y habitó entre nosotros.",
+          "c": "Jn 1, 14",
+          "r": "Dios no se quedó lejos dando órdenes desde el cielo: vino a vivir nuestra vida. Conoció el frío, la pobreza, el cansancio y la ternura de una madre. Nada de lo humano le es ajeno. Cuéntale hoy tus cosas como se le cuentan a alguien que de verdad entiende."
+        },
+        {
+          "q": "Ahora, Señor, según tu palabra, puedes dejar que tu siervo muera en paz.",
+          "c": "Lc 2, 29",
+          "r": "Simeón tiene al Niño en brazos y ya no necesita nada más. La verdadera paz no viene de tenerlo todo resuelto, sino de tener a Dios cerca. Pide hoy ese descanso del alma que solo da la presencia de Jesús."
+        },
+        {
+          "q": "Bajó con ellos a Nazaret y siguió sujeto a ellos.",
+          "c": "Lc 2, 51",
+          "r": "El Hijo de Dios aprende a obedecer en una casa sencilla. La familia es la primera escuela de santidad: allí se aprende a ceder, a perdonar y a servir. Pide por tu familia de hoy y por la que estás llamado a formar, para que sea un pequeño Nazaret."
+        }
+      ]
+    },
+    "2026-12-06": {
+      "set": "glo",
+      "m": [
+        {
+          "q": "La paz esté con ustedes.",
+          "c": "Jn 20, 19",
+          "r": "El Resucitado no llega con reproches para los que huyeron, sino con paz. Así trata Jesús nuestras infidelidades: muestra sus llagas y ofrece paz. Recibe hoy esa paz y llévala a quien tú también necesitas perdonar."
+        },
+        {
+          "q": "Mientras los bendecía, se separó de ellos y fue llevado al cielo.",
+          "c": "Lc 24, 51",
+          "r": "Lo último que hace Jesús en la tierra es bendecir. Sus manos alzadas sobre los discípulos siguen extendidas sobre ti. Vive hoy bajo esa bendición, y sé tú también bendición para otros con tus palabras."
+        },
+        {
+          "q": "Vieron aparecer unas lenguas como de fuego, que se repartieron y se posaron sobre cada uno de ellos.",
+          "c": "Hch 2, 3",
+          "r": "El fuego del Espíritu se reparte y se posa sobre cada uno, con nombre propio. Dios no ama en serie: te ama a ti. Hay un don que el Espíritu te ha dado para el bien de otros; pídele luz para descubrirlo y valor para ponerlo a trabajar."
+        },
+        {
+          "q": "¿Quién es esta que surge como la aurora, bella como la luna, radiante como el sol?",
+          "c": "Ct 6, 10",
+          "r": "La Iglesia ve en María la aurora de una humanidad nueva. Su belleza es la de una criatura totalmente abierta a Dios. Contemplarla despierta en nosotros la nostalgia del cielo. Pídele que ilumine tus noches, como la aurora anuncia el día."
+        },
+        {
+          "q": "Tú eres la gloria de Jerusalén, tú la alegría de Israel, tú el orgullo de nuestra raza.",
+          "c": "Jdt 15, 9",
+          "r": "La Iglesia aplica a María estas palabras de alabanza: ella es el orgullo de nuestra raza. Su corona no la aleja de nosotros; la hace más Madre. Confíale hoy tus intenciones con la seguridad de quien habla con una Reina que es, ante todo, Madre."
+        }
+      ]
+    },
+    "2026-12-07": {
+      "set": "goz",
+      "m": [
+        {
+          "q": "No temas, María, porque Dios te ha favorecido.",
+          "c": "Lc 1, 30",
+          "r": "El ángel conoce el temblor de una joven ante algo demasiado grande, y por eso empieza quitando el miedo. Tal vez tú también estás ante una decisión que te asusta: un trabajo, un compromiso, un paso en tu vocación. Dios no te pide valentía de héroe, sino confianza de hijo. En esta noche de velitas, enciende una luz y entrégale ese temor por su nombre."
+        },
+        {
+          "q": "En aquellos días, María partió y fue sin demora a un pueblo de la montaña de Judá.",
+          "c": "Lc 1, 39",
+          "r": "María sube a la montaña llevando en su seno al Salvador, y lo hace para acompañar a una mujer anciana en su embarazo. El amor verdadero no calcula la distancia ni el cansancio del camino. Piensa en los mayores de tu familia: abuelos, tíos, vecinos que esperan una visita que nunca llega. Esta semana, sube tú también tu montaña y ve a verlos."
+        },
+        {
+          "q": "Fueron rápidamente y encontraron a María, a José y al recién nacido acostado en el pesebre.",
+          "c": "Lc 2, 16",
+          "r": "Los primeros en llegar a Belén son pastores que velaban de noche, gente sencilla y mal mirada. Dios se revela primero a los que trabajan mientras otros duermen. Recuerda hoy a quienes cumplen turnos de noche: vigilantes, enfermeras, conductores, madres que no descansan. Pide que también ellos escuchen el anuncio de los ángeles, y trátalos con especial gratitud."
+        },
+        {
+          "q": "Se puso a dar gracias a Dios y hablaba acerca del niño a todos los que esperaban la redención de Jerusalén.",
+          "c": "Lc 2, 38",
+          "r": "Ana era viuda y anciana, y había pasado años sirviendo a Dios con ayunos y oraciones. Su larga espera no la amargó: la volvió capaz de reconocer al Niño. La vejez vivida en oración es un tesoro para la Iglesia. Agradece hoy la fe de tus abuelos, pide por los ancianos que están solos y aprende de ellos a esperar sin cansarte."
+        },
+        {
+          "q": "Al tercer día, lo hallaron en el Templo, sentado en medio de los doctores de la Ley, escuchándolos y haciéndoles preguntas.",
+          "c": "Lc 2, 46",
+          "r": "Jesús, que es la Sabiduría misma, escucha y pregunta. No tengas miedo de las preguntas sobre tu fe: buscadas con humildad, te llevan más hondo en el misterio de Dios. Si en tu casa hay jóvenes con dudas, no los regañes; escúchalos como escuchaban aquellos maestros. Busca esta semana una respuesta en el Catecismo o en un sacerdote de confianza."
+        }
+      ]
+    },
+    "2026-12-08": {
+      "set": "dol",
+      "m": [
+        {
+          "q": "Entonces se le apareció un ángel del cielo que lo reconfortaba.",
+          "c": "Lc 22, 43",
+          "r": "Ni siquiera Jesús quiso atravesar solo su agonía, y el Padre le envió consuelo. Dios no siempre quita la prueba, pero nunca deja de dar la fuerza para vivirla. Recuerda a las personas que han sido ángeles para ti en tus noches difíciles y da gracias por ellas. Luego pregúntate a quién puedes reconfortar hoy con una palabra o una presencia."
+        },
+        {
+          "q": "Pilato, queriendo contentar a la multitud, después de haberlo hecho azotar, lo entregó para que fuera crucificado.",
+          "c": "Mc 15, 15",
+          "r": "Pilato sabía que Jesús era inocente, pero prefirió quedar bien con la multitud. Los azotes de Cristo nacen también de la cobardía de quien calla para no perder su puesto. Pide valor para obrar según tu conciencia aunque te cueste la aprobación de otros: en el trabajo, entre tus amigos, en las redes. Que hoy no entregues a nadie por miedo al qué dirán."
+        },
+        {
+          "q": "Lo vistieron con un manto de púrpura, hicieron una corona de espinas y se la colocaron.",
+          "c": "Mc 15, 17",
+          "r": "Los soldados convierten el dolor de Jesús en espectáculo y diversión. Cuántas veces la burla se esconde en un chiste, un apodo o un comentario que hiere. Jesús recibe en su cabeza todas esas espinas que lanzamos con la lengua. Pide perdón por las palabras que han lastimado a otros y proponte hoy no reírte nunca a costa de nadie."
+        },
+        {
+          "q": "Hijas de Jerusalén, no lloren por mí; lloren más bien por ustedes y por sus hijos.",
+          "c": "Lc 23, 28",
+          "r": "Agotado bajo la cruz, Jesús todavía se detiene a consolar a unas mujeres que lloran. Su sufrimiento no lo encierra en sí mismo. A las madres que se angustian por el rumbo de sus hijos, Él les enseña a convertir las lágrimas en oración y en esperanza. Pon hoy en su corazón a cada hijo que te preocupa, nombrándolo uno por uno."
+        },
+        {
+          "q": "Junto a la cruz de Jesús estaba su madre.",
+          "c": "Jn 19, 25",
+          "r": "En la fiesta de la Inmaculada, contempla a la Purísima de pie junto a la cruz. No pudo evitar el dolor de su Hijo, pero no se fue. Su corazón sin pecado fue también el más traspasado. Hay sufrimientos que no puedes resolver, solo acompañar. Pide a María la gracia de quedarte junto a quienes padecen, sin huir y sin discursos."
+        }
+      ]
+    },
+    "2026-12-09": {
+      "set": "glo",
+      "m": [
+        {
+          "q": "No teman; avisen a mis hermanos que vayan a Galilea, y allí me verán.",
+          "c": "Mt 28, 10",
+          "r": "El Resucitado no cita a sus amigos en un lugar extraordinario, sino en Galilea, donde se conocieron, entre redes y barcas. Allí, en lo cotidiano, lo verán. Jesús vivo te espera también en tu Galilea: la cocina, la oficina, la obra, el salón de clase. Hoy, en medio de tus tareas de siempre, detente un momento y dile: sé que estás aquí."
+        },
+        {
+          "q": "Dicho esto, lo vieron elevarse, y una nube lo ocultó de la vista de ellos.",
+          "c": "Hch 1, 9",
+          "r": "La nube esconde a Jesús, pero no lo aleja. Lo que los ojos dejan de ver, la fe lo sigue tocando. Muchas familias conocen el dolor de la separación: hijos que emigraron, padres lejanos, seres queridos que partieron. Cristo, sentado a la derecha del Padre, une lo que la distancia separa. Ofrece hoy una oración por los tuyos que están lejos."
+        },
+        {
+          "q": "Se congregó la multitud, y cada uno los oía hablar en su propia lengua.",
+          "c": "Hch 2, 6",
+          "r": "En Pentecostés el Espíritu no borra las diferencias: hace que se entiendan. Babel dispersó; el Espíritu reúne. En tu casa también se hablan lenguas distintas: la del adolescente, la del abuelo, la del esposo cansado. Pide al Espíritu Santo el don de escuchar hasta comprender, y busca hoy una conversación pendiente con alguien a quien te cuesta entender."
+        },
+        {
+          "q": "Se abrió el Templo de Dios que está en el cielo, y quedó a la vista el Arca de su Alianza.",
+          "c": "Ap 11, 19",
+          "r": "La Iglesia llama a María Arca de la Alianza, porque llevó en su seno a la Palabra de Dios hecha carne. Por eso su cuerpo no conoció la corrupción del sepulcro. También tu cuerpo es templo y está destinado a la resurrección. Trátalo con respeto y pureza, y mira con la misma dignidad el cuerpo de los demás, sobre todo el de los enfermos."
+        },
+        {
+          "q": "Bendita seas, hija, por el Dios Altísimo, más que todas las mujeres de la tierra.",
+          "c": "Jdt 13, 18",
+          "r": "Judit salvó a su pueblo con fe y valentía, y la Iglesia ve en ella una figura de María, Reina y bendita entre las mujeres. Su corona honra a todas las mujeres que sostienen la vida con su entrega silenciosa. Pide hoy por las madres cabeza de hogar, por las campesinas y las trabajadoras, y agradece a una mujer concreta lo que ha hecho por ti."
+        }
+      ]
+    },
+    "2026-12-10": {
+      "set": "lum",
+      "m": [
+        {
+          "q": "Este es el Cordero de Dios, que quita el pecado del mundo.",
+          "c": "Jn 1, 29",
+          "r": "Juan Bautista tenía discípulos y fama, pero su alegría era señalar a otro. Toda su misión cabe en un dedo que apunta a Jesús. Padres, padrinos y catequistas tienen esa misma tarea: no atar a nadie a sí mismos, sino llevarlo a Cristo. Recuerda hoy a tus padrinos de bautismo, reza por ellos y piensa cómo puedes señalar a Jesús con tu vida."
+        },
+        {
+          "q": "Jesús dijo a los sirvientes: «Llenen de agua estas tinajas». Y las llenaron hasta el borde.",
+          "c": "Jn 2, 7",
+          "r": "Los sirvientes no entienden para qué sirve tanta agua, pero obedecen y llenan las tinajas hasta el borde. Jesús hizo el milagro con el trabajo generoso de ellos. Dios cuenta con tu esfuerzo, aunque parezca humilde y repetitivo. Haz hoy tu trabajo completo, sin dejarlo a medias, y ofrécelo para que el Señor lo convierta en vino nuevo."
+        },
+        {
+          "q": "El Espíritu del Señor está sobre mí... Él me envió a llevar la Buena Noticia a los pobres.",
+          "c": "Lc 4, 18",
+          "r": "Jesús inaugura su misión en la sinagoga de Nazaret proclamando una noticia buena para los pobres, los cautivos y los que sufren. El Reino no es una idea: tiene rostro de vecino necesitado, de preso olvidado, de enfermo sin visita. Convertirse es también abrir los ojos a ellos. Elige esta semana un gesto concreto de caridad con alguien que no podrá devolvértelo."
+        },
+        {
+          "q": "Hablaban de su partida, que iba a cumplirse en Jerusalén.",
+          "c": "Lc 9, 31",
+          "r": "En medio de la luz, Moisés y Elías conversan con Jesús sobre su Pasión. La gloria y la cruz no están separadas: el Tabor prepara para el Calvario. Si hoy atraviesas una enfermedad, una pérdida o un fracaso, recuerda que tu historia también va hacia la luz. Pide al Señor que te deje ver un destello de su gloria para no desfallecer."
+        },
+        {
+          "q": "Cada vez que coman este pan y beban esta copa, proclamarán la muerte del Señor hasta que él vuelva.",
+          "c": "1 Co 11, 26",
+          "r": "En cada Misa la Iglesia hace presente el sacrificio de Cristo y, a la vez, mira hacia adelante, esperando su venida. En este Adviento, la Eucaristía es la mejor manera de preparar la Navidad: Jesús, que vendrá en gloria, ya viene hoy al altar. No faltes a la Misa del domingo, y llega unos minutos antes para recibirlo con el corazón despierto."
+        }
+      ]
+    },
+    "2026-12-11": {
+      "set": "dol",
+      "m": [
+        {
+          "q": "Judas, ¿con un beso entregas al Hijo del hombre?",
+          "c": "Lc 22, 48",
+          "r": "En el huerto, la traición llega con un gesto de cariño. Jesús no responde con odio: todavía llama a Judas por su nombre y le da una oportunidad de volver. Quizá cargas la herida de alguien en quien confiabas. Quizá también tú has fallado a quien te quería. Pide hoy un corazón que no se endurezca y la humildad de reparar tus propias traiciones."
+        },
+        {
+          "q": "Él soportaba nuestros sufrimientos y cargaba con nuestras dolencias.",
+          "c": "Is 53, 4",
+          "r": "Bajo los azotes, Jesús hace suyo el dolor de todo cuerpo enfermo. Nadie que sufre en una cama de hospital está fuera de su compasión. Si cuidas a un enfermo, tus manos cansadas tocan la carne de Cristo. Ofrece hoy tus dolencias, grandes o pequeñas, por los enfermos que no tienen quien los acompañe, y visita o llama a alguno de ellos."
+        },
+        {
+          "q": "Le golpeaban la cabeza con una caña, lo escupían y, doblando la rodilla, le rendían homenaje.",
+          "c": "Mc 15, 19",
+          "r": "Los soldados se arrodillan ante Jesús, pero es una reverencia vacía, llena de desprecio. Este misterio desenmascara una religiosidad de puras apariencias: gestos piadosos con el corazón lejos. Pregúntate si en tus genuflexiones y en tu oración hay un corazón presente o solo un cuerpo que repite. Pide que cada vez que te arrodilles ante el Señor lo adores de verdad como tu Rey."
+        },
+        {
+          "q": "Fijos los ojos en Jesús... que soportó la cruz sin miedo a la ignominia.",
+          "c": "Heb 12, 2",
+          "r": "Hay cruces que no duran un día, sino años: una enfermedad crónica, un hijo difícil, un matrimonio que atraviesa la aridez, una deuda que no se acaba. Jesús caminó hasta el final sin apartar la mirada del Padre. El secreto de la perseverancia es no mirar solo el peso, sino a Él. Pide hoy constancia para dar un paso más con los ojos puestos en Cristo."
+        },
+        {
+          "q": "Uno de los soldados le atravesó el costado con la lanza, y en seguida brotó sangre y agua.",
+          "c": "Jn 19, 34",
+          "r": "Del costado abierto de Cristo nacen los sacramentos: el agua del bautismo y la sangre de la Eucaristía. Los Padres de la Iglesia vieron allí nacer a la Iglesia, como Eva del costado de Adán. Ese corazón traspasado sigue abierto para ti, aunque te sientas indigno. Acércate pronto a la confesión y entra por esa herida de misericordia."
+        }
+      ]
+    },
+    "2026-12-12": {
+      "set": "goz",
+      "m": [
+        {
+          "q": "Concebirás y darás a luz un hijo, y le pondrás por nombre Jesús.",
+          "c": "Lc 1, 31",
+          "r": "La salvación del mundo comenzó como una vida diminuta, escondida en el seno de María. Desde ese instante, toda vida humana lleva una dignidad sagrada. Pide hoy por las mujeres embarazadas, especialmente por las que tienen miedo o están solas, y por los niños por nacer. Y pronuncia con amor el nombre de Jesús, el nombre que el ángel trajo del cielo."
+        },
+        {
+          "q": "María permaneció con Isabel unos tres meses y luego regresó a su casa.",
+          "c": "Lc 1, 56",
+          "r": "María no hizo una visita de cortesía: se quedó tres meses, hasta que la ayuda ya no hizo falta. Hoy, fiesta de Nuestra Señora de Guadalupe, recordamos que sigue visitando a sus hijos, como visitó a Juan Diego en el Tepeyac: «¿No estoy yo aquí, que soy tu madre?». Pídele constancia en el servicio y acompaña a alguien sin prisa por irte."
+        },
+        {
+          "q": "Al entrar en la casa, encontraron al niño con María, su madre, y postrándose, le rindieron homenaje.",
+          "c": "Mt 2, 11",
+          "r": "Los magos vinieron de lejos, siguiendo una estrella, y al encontrar al Niño se postraron. Dios atrae a los que buscan con sinceridad, aunque vengan de caminos distintos. Ofrécele, como ellos, lo mejor que tienes: tu tiempo, tu talento, tu adoración. Y pide por los que buscan la verdad sin saber todavía que es Jesús, para que encuentren su estrella."
+        },
+        {
+          "q": "Conducido por el mismo Espíritu, fue al Templo.",
+          "c": "Lc 2, 27",
+          "r": "Simeón llegó al Templo en el momento justo porque se dejó llevar por el Espíritu Santo. Las inspiraciones de Dios suelen ser suaves: un impulso de llamar a alguien, de rezar, de pedir perdón. Quien las sigue se encuentra con Cristo. Pide un corazón atento a esos toques interiores, y obedece hoy la primera buena inspiración que te venga."
+        },
+        {
+          "q": "Ellos no comprendieron lo que les decía.",
+          "c": "Lc 2, 50",
+          "r": "Ni María ni José, tan santos, comprendieron en ese momento la respuesta de Jesús. No entender no es falta de fe; es parte del camino. A veces no comprendes los caminos de Dios, o las decisiones de un hijo, de tu pareja, de un amigo. Pide la paciencia de María, que no exige explicaciones inmediatas y espera con amor a que llegue la luz."
+        }
+      ]
+    },
+    "2026-12-13": {
+      "set": "glo",
+      "m": [
+        {
+          "q": "No seas incrédulo, sino hombre de fe. Tomás respondió: «¡Señor mío y Dios mío!».",
+          "c": "Jn 20, 27-28",
+          "r": "Tomás no estaba con la comunidad cuando llegó Jesús, y su fe se debilitó en la soledad. Ocho días después, ya reunido con los otros, recibe la visita del Señor. La fe se cuida acompañada: en la parroquia, en un grupo, en la familia que reza unida. Si dudas, no te aísles. Repite hoy, ante la Hostia consagrada: ¡Señor mío y Dios mío!"
+        },
+        {
+          "q": "Él puede salvar en forma definitiva a los que se acercan a Dios por su intermedio, ya que vive eternamente para interceder por ellos.",
+          "c": "Heb 7, 25",
+          "r": "Jesús no subió al cielo para descansar de nosotros. Allí, con su humanidad glorificada y sus llagas, intercede sin cesar ante el Padre. Cuando tu oración te parezca pobre o distraída, únela a la suya: Él completa lo que te falta. Termina hoy cada petición diciendo «por Jesucristo nuestro Señor», sabiendo que Él mismo la presenta."
+        },
+        {
+          "q": "El fruto del Espíritu es: amor, alegría y paz, magnanimidad, afabilidad, bondad y confianza, mansedumbre y temperancia.",
+          "c": "Gál 5, 22-23",
+          "r": "Al Espíritu Santo se le reconoce por sus frutos. No hace falta un milagro para ver que actúa: basta una paciencia que antes no tenías, una alegría que resiste, una bondad que sorprende. Mira cuál de estos frutos le falta hoy a tu vida, a tu trabajo, a tu manera de tratar a los tuyos, y pídeselo con humildad al Espíritu."
+        },
+        {
+          "q": "Levántate, amada mía, hermosa mía, y ven. Porque ya pasó el invierno.",
+          "c": "Ct 2, 10-11",
+          "r": "La Iglesia escucha aquí a Dios que llama a María a la primavera eterna del cielo. Su Asunción anuncia que los inviernos de la historia y del alma no son para siempre. Si atraviesas una temporada fría y larga de duelo, soledad o cansancio, mira a la Madre glorificada y pídele que te ayude a creer en la primavera que Dios te prepara."
+        },
+        {
+          "q": "Toda espléndida, la hija del rey va adentro, con vestidos bordados en oro.",
+          "c": "Sal 45, 14",
+          "r": "La belleza de la Reina no está en el oro del vestido, sino en su interior: una gracia sin mancha y un corazón totalmente de Dios. En un mundo que mide el valor por la apariencia, las fotos y los seguidores, María te recuerda dónde está la verdadera dignidad. Cuida hoy tu vida interior tanto como tu imagen, y regala tiempo a la oración silenciosa."
+        }
+      ]
+    },
+    "2026-12-14": {
+      "set": "goz",
+      "m": [
+        {
+          "q": "El ángel Gabriel fue enviado por Dios a una ciudad de Galilea llamada Nazaret, a una virgen desposada con un hombre llamado José.",
+          "c": "Lc 1, 26-27",
+          "r": "Nazaret era un pueblo pequeño del que nadie esperaba nada, y allí eligió Dios entrar en la historia. No necesita escenarios importantes: le basta un corazón abierto. Tu barrio, tu vereda, tu casa sencilla no están lejos de su mirada. Agradece hoy el lugar donde vives y pídele a María que te ayude a reconocer que también allí Dios quiere hacer cosas grandes."
+        },
+        {
+          "q": "Isabel quedó llena del Espíritu Santo y exclamó: «¡Bendita tú entre las mujeres y bendito el fruto de tu vientre!».",
+          "c": "Lc 1, 41-42",
+          "r": "Isabel, mayor y respetada, no siente envidia de la joven que llega: la bendice en voz alta. El Espíritu Santo se nota en quien sabe alegrarse del bien ajeno. Cuántas palabras nuestras critican, comparan o restan. Proponte hoy decir una palabra de bendición a alguien de tu familia o de tu trabajo, y reconoce en voz alta lo bueno que Dios ha puesto en él."
+        },
+        {
+          "q": "Gloria a Dios en las alturas, y en la tierra paz a los hombres que ama el Señor.",
+          "c": "Lc 2, 14",
+          "r": "Los ángeles unen dos cosas que nosotros solemos separar: la gloria de Dios y la paz de los hombres. Cuando Dios ocupa el primer lugar, el corazón se aquieta. En estos días de compras, ruido y prisas, es fácil celebrar la Navidad olvidando al Niño. Regálale hoy un rato de silencio ante el pesebre de tu casa y deja que su paz te ordene por dentro."
+        },
+        {
+          "q": "Este niño está puesto para caída y elevación de muchos en Israel, y para ser signo de contradicción.",
+          "c": "Lc 2, 34",
+          "r": "Simeón anuncia que Jesús no dejará a nadie indiferente. Seguirlo trae alegría, pero también incomprensiones: en la universidad, en la oficina, incluso en la propia familia. No te extrañe que tu fe a veces incomode. Jesús fue el primero en ser contradicho y no dejó de amar. Pídele la valentía serena de ser coherente, sin agresividad y sin vergüenza."
+        },
+        {
+          "q": "Creyendo que estaba en la caravana, hicieron un día de camino.",
+          "c": "Lc 2, 44",
+          "r": "María y José no perdieron a Jesús por descuido grave, sino por dar por hecho que iba con ellos. También a nosotros nos pasa: seguimos la rutina religiosa sin notar que hace tiempo no hablamos con Él. Antes de dormir, haz hoy un breve examen de conciencia y pregúntate con sinceridad: ¿dónde estuvo Jesús en mi día? ¿Caminé con Él o solo lo supuse?"
+        }
+      ]
+    },
+    "2026-12-15": {
+      "set": "dol",
+      "m": [
+        {
+          "q": "¿Ni siquiera han podido velar una hora conmigo?",
+          "c": "Mt 26, 40",
+          "r": "Jesús no pide a sus amigos que lo libren de la angustia, solo que se queden despiertos a su lado. Y se duermen. Su pregunta no es un regaño, es la queja de un corazón que busca compañía. Él sigue esperándote en el Sagrario, muchas veces solo. Busca esta semana una hora, o al menos unos minutos, para acompañarlo ante el Santísimo."
+        },
+        {
+          "q": "Entonces les soltó a Barrabás, y a Jesús, después de hacerlo azotar, lo entregó para que fuera crucificado.",
+          "c": "Mt 27, 26",
+          "r": "Barrabás sale libre mientras el inocente recibe los azotes. Esa escena es la historia de cada uno de nosotros: Jesús ocupa el lugar que merecía el culpable. No hay mayor motivo de gratitud. Mira tus faltas sin desesperarte, porque Él ya pagó por ellas. Dale gracias hoy con un acto concreto de misericordia hacia alguien que también necesita una segunda oportunidad."
+        },
+        {
+          "q": "Lo desnudaron y le echaron encima un manto de color púrpura.",
+          "c": "Mt 27, 28",
+          "r": "Los soldados visten a Jesús como un rey de burla, sin saber que es el Rey verdadero. Su realeza no se impone con gritos, sino que se entrega en silencio. Si tienes autoridad sobre otros —como padre, jefe, maestro o líder— este misterio te pregunta cómo la ejerces. Pídele a Cristo que tu mando sea servicio, y trata hoy con respeto especial a quien depende de ti."
+        },
+        {
+          "q": "Lleven las cargas los unos de los otros, y así cumplirán la ley de Cristo.",
+          "c": "Gál 6, 2",
+          "r": "Jesús cargó con el madero de todos, y nos dejó una tarea: aliviar el peso de los demás. A tu lado hay alguien agobiado: un compañero de trabajo con demasiadas tareas, una madre cansada, un vecino que no se atreve a pedir ayuda. No esperes a que te lo pidan. Ofrécete hoy a cargar un poco de lo que pesa a otro, aunque sea por un rato."
+        },
+        {
+          "q": "Tengo sed.",
+          "c": "Jn 19, 28",
+          "r": "Desde la cruz, Jesús tiene sed de agua, pero sobre todo de nuestro amor. Santa Teresa de Calcuta escuchaba ese grito en cada pobre y en cada alma alejada. Él no se cansa de desearte. Calma hoy su sed con una oración sincera, y dale de beber en el hermano: una visita a un enfermo, un plato de comida, una escucha paciente a quien vive solo."
+        }
+      ]
+    },
+    "2026-12-16": {
+      "set": "glo",
+      "m": [
+        {
+          "q": "Quédate con nosotros, porque atardece y el día ya ha declinado.",
+          "c": "Lc 24, 29",
+          "r": "Los de Emaús todavía no sabían quién era el caminante, pero le abrieron la puerta de su casa. Y en esa mesa sencilla lo reconocieron. Hoy comienza la Novena de Aguinaldos, y muchas casas se abren para rezar juntos. Que la tuya también sea casa abierta: invita a un vecino, a alguien solo, y pon a Jesús en el centro de la mesa."
+        },
+        {
+          "q": "Busquen las cosas de arriba, donde está Cristo sentado a la derecha de Dios.",
+          "c": "Col 3, 1",
+          "r": "Jesús subió al cielo para que nuestro corazón tuviera un norte. Buscar las cosas de arriba no es despreciar la tierra, sino no dejarse atrapar por ella. En diciembre, el afán de comprar y aparentar puede ocupar todo el espacio. Pregúntate qué regalo no se compra con dinero, y ofrécelo hoy: tiempo, perdón, una visita, una oración por alguien."
+        },
+        {
+          "q": "El Espíritu Santo, que el Padre enviará en mi nombre, les enseñará todo y les recordará todo lo que yo les he dicho.",
+          "c": "Jn 14, 26",
+          "r": "El Espíritu Santo es la memoria viva de la Iglesia. Él hace que las palabras de Jesús, leídas mil veces, de pronto te toquen como nuevas. Sin Él, la Biblia es un libro antiguo; con Él, es una carta escrita para ti. Antes de abrir el Evangelio, acostúmbrate a decir: Ven, Espíritu Santo, y deja que Él te recuerde lo que necesitas hoy."
+        },
+        {
+          "q": "Cuando haya ido y les haya preparado un lugar, volveré y los llevaré conmigo, para que donde yo esté, estén también ustedes.",
+          "c": "Jn 14, 3",
+          "r": "En María llevada al cielo, Jesús cumplió primero esta promesa. Ella va delante, y nos dice que el lugar prometido es real. En estas fiestas muchas familias sienten una silla vacía y la nostalgia de quienes ya partieron. La Asunción es consuelo: el amor no termina en el sepulcro. Encomienda hoy a tus difuntos a la Virgen y pide por ellos con esperanza."
+        },
+        {
+          "q": "Hizo poner un trono para la madre del rey, y ella se sentó a su derecha.",
+          "c": "1 Re 2, 19",
+          "r": "En el antiguo Israel, la madre del rey era reina y abogaba por el pueblo ante su hijo. La Iglesia contempla así a María: sentada junto a Cristo, no para mandar, sino para interceder. Ningún ruego sencillo le parece pequeño. Llévale hoy esa petición que te da vergüenza o que crees insignificante, y confía en que ella sabe cómo presentarla al Rey."
+        }
+      ]
+    },
+    "2026-12-17": {
+      "set": "lum",
+      "m": [
+        {
+          "q": "Miren a mi siervo, a quien sostengo, mi elegido, en quien me complazco. He puesto mi espíritu sobre él.",
+          "c": "Is 42, 1",
+          "r": "En el Jordán se cumple lo que anunció el profeta: Jesús es el Siervo elegido que vino a servir. Por tu bautismo participas de esa misma misión: eres sacerdote, profeta y rey. No eres cristiano de nombre, sino enviado. Si no conoces la fecha de tu bautismo, averíguala y celébrala como un cumpleaños; da gracias ese día por la vida nueva recibida."
+        },
+        {
+          "q": "Jesús también fue invitado a la boda con sus discípulos.",
+          "c": "Jn 2, 2",
+          "r": "El milagro fue posible porque alguien tuvo la idea de invitar a Jesús. Un noviazgo o un matrimonio donde Él es invitado tiene una reserva de vino que no se acaba. Si tienes novio o novia, recen juntos aunque sea una avemaría; si estás casado, bendigan juntos la mesa. Invita hoy a Jesús y a María a tu historia de amor."
+        },
+        {
+          "q": "El Reino de los cielos se parece a un grano de mostaza que un hombre sembró en su campo.",
+          "c": "Mt 13, 31",
+          "r": "Dios no construye su Reino con grandes campañas, sino con semillas casi invisibles: una palabra de aliento, una oración, una catequesis en una vereda lejana. Lo pequeño, hecho con amor, crece más allá de lo que imaginas. No te desanimes si no ves frutos. Siembra hoy un gesto pequeño de bondad y deja que Dios se encargue del crecimiento a su tiempo."
+        },
+        {
+          "q": "Nosotros mismos oímos esta voz venida del cielo, cuando estábamos con él en el monte santo.",
+          "c": "2 Pe 1, 18",
+          "r": "Muchos años después, ya anciano, Pedro sigue recordando la luz del Tabor. Aquella experiencia lo sostuvo en las negaciones, en la cárcel y en el martirio. También tú has vivido momentos en que Dios se hizo cercano. No los olvides: son tesoros para los días oscuros. Escribe hoy alguno de esos recuerdos de gracia y vuelve a leerlo cuando la fe se canse."
+        },
+        {
+          "q": "Si yo, el Señor y el Maestro, les he lavado los pies, también ustedes deben lavarse los pies unos a otros.",
+          "c": "Jn 13, 14",
+          "r": "La misma noche en que se hizo pan, Jesús se arrodilló ante sus discípulos. Eucaristía y servicio son inseparables: quien comulga el Cuerpo de Cristo aprende a inclinarse ante el hermano. No basta ir a Misa si salimos indiferentes. Después de tu próxima comunión, busca un servicio humilde que nadie quiera hacer en tu casa o en tu parroquia, y hazlo con alegría."
+        }
+      ]
+    },
+    "2026-12-18": {
+      "set": "dol",
+      "m": [
+        {
+          "q": "Tomó consigo a Pedro, Santiago y Juan, y comenzó a sentir temor y angustia.",
+          "c": "Mc 14, 33",
+          "r": "Jesús, verdadero hombre, sintió miedo y angustia. Su alma no estaba hecha de piedra. Por eso puede comprender a quien vive con ansiedad, con depresión o con noches sin sueño. Sentir temor no es pecado ni falta de fe. Él tampoco quiso estar solo y llamó a sus amigos. Pide hoy por quienes sufren en su mente, y si lo necesitas, no te avergüences de pedir ayuda."
+        },
+        {
+          "q": "Despreciado y rechazado por los hombres, varón de dolores, acostumbrado al sufrimiento, ante quien se aparta el rostro.",
+          "c": "Is 53, 3",
+          "r": "El Cristo azotado es aquel de quien todos apartan la mirada. Sigue presente en el habitante de calle, en el adicto, en quien huele mal y nadie quiere tocar. Contemplar su cuerpo herido nos cura de la indiferencia. La próxima vez que te cruces con alguien así, no voltees la cara: míralo a los ojos, salúdalo con respeto y ofrécele lo que puedas."
+        },
+        {
+          "q": "Sometemos todo pensamiento a la obediencia de Cristo.",
+          "c": "2 Co 10, 5",
+          "r": "Las espinas hieren la cabeza de Jesús, allí donde nacen los pensamientos. Él quiso sufrir también por nuestras ideas torcidas: el rencor que se rumia, los juicios, la tristeza que se repite una y otra vez, las fantasías que alejan de Dios. Ofrécele tu mente cansada. Hoy, cada vez que llegue un pensamiento que te hace daño, repite despacio: Jesús, en ti confío."
+        },
+        {
+          "q": "Llevaban también a otros dos malhechores para ejecutarlos con él.",
+          "c": "Lc 23, 32",
+          "r": "Jesús recorre el camino de la cruz en compañía de condenados. No se avergüenza de ser contado entre ellos. Desde entonces, ninguna cárcel está fuera de su alcance. Piensa en los presos y en sus familias, que cargan con la vergüenza y la pobreza. Reza hoy por ellos y por quienes los visitan en nombre de la Iglesia, y no definas a nadie solo por su peor error."
+        },
+        {
+          "q": "Verdaderamente este hombre era Hijo de Dios.",
+          "c": "Mc 15, 39",
+          "r": "El centurión había visto morir a muchos hombres, pero nunca a alguien así. No fue un milagro lo que lo convenció, sino la manera en que Jesús murió: perdonando y entregándose al Padre. También tu forma de vivir el dolor puede hablar de Dios a otros. Pide la gracia de sufrir sin amargura, para que quien te vea en la prueba descubra la fe."
+        }
+      ]
+    },
+    "2026-12-19": {
+      "set": "goz",
+      "m": [
+        {
+          "q": "María dijo al ángel: «¿Cómo será esto, puesto que no conozco varón?».",
+          "c": "Lc 1, 34",
+          "r": "María no responde con un sí ciego: pregunta. Su duda no es desconfianza, sino deseo de entender lo que Dios le pide. Dios no se ofende con tus preguntas sinceras. Si estás discerniendo tu vocación, un noviazgo o un cambio de vida, háblalo con Él con la misma franqueza. Pídele a María un corazón limpio que pregunte con humildad y obedezca con amor."
+        },
+        {
+          "q": "Derribó del trono a los poderosos y enalteció a los humildes; a los hambrientos los colmó de bienes.",
+          "c": "Lc 1, 52-53",
+          "r": "En casa de Isabel, María canta un Dios que se pone del lado de los pequeños. Su Magníficat no es poesía bonita: es una promesa para los pobres. Esta Navidad muchas familias no tendrán qué poner en la mesa. Deja que el canto de María se haga obra en ti: comparte un mercado, un regalo o una cena con quien pasa necesidad."
+        },
+        {
+          "q": "Esto les servirá de señal: encontrarán un niño envuelto en pañales y acostado en un pesebre.",
+          "c": "Lc 2, 12",
+          "r": "La señal que da el ángel no es un trueno ni un palacio, sino la fragilidad de un recién nacido. Dios se deja reconocer en lo débil. Así sigue apareciendo: en un bebé que llora, en un anciano que ya no se vale por sí mismo, en un enfermo. Busca hoy a alguien frágil cerca de ti y cuídalo con la ternura con que María envolvió a su Hijo."
+        },
+        {
+          "q": "Su padre y su madre estaban admirados por lo que se decía de él.",
+          "c": "Lc 2, 33",
+          "r": "María y José conocían a Jesús mejor que nadie, y aun así no dejaban de asombrarse de Él. El asombro mantiene vivo el amor en la familia. Los hijos no son una propiedad, sino un misterio que Dios confía. Si eres padre o madre, mira hoy a tus hijos con ojos nuevos, dales gracias a Dios por ellos y bendícelos antes de dormir."
+        },
+        {
+          "q": "Sus padres iban todos los años a Jerusalén para la fiesta de la Pascua.",
+          "c": "Lc 2, 41",
+          "r": "Jesús creció en una familia que guardaba sus costumbres de fe: año tras año subían juntos al Templo. Esas tradiciones formaron su corazón. Nuestra Novena de Aguinaldos, el pesebre y la oración en familia son también caminos que dejan huella en los niños. No los cambies por el afán o la pantalla. Reúne hoy a los tuyos para rezar la novena con alegría."
+        }
+      ]
+    },
+    "2026-12-20": {
+      "set": "glo",
+      "m": [
+        {
+          "q": "Jesús les dijo: «Vengan a desayunar».",
+          "c": "Jn 21, 12",
+          "r": "Los discípulos habían pasado la noche pescando sin sacar nada. Al amanecer, el Resucitado los espera en la orilla con fuego encendido y pan. No los regaña por el fracaso: les sirve el desayuno. Así cuida Jesús a los que llegan cansados de trabajar sin resultados. Ofrécele hoy tus esfuerzos frustrados y deja que Él te reponga las fuerzas."
+        },
+        {
+          "q": "Les conviene que yo me vaya, porque si no me voy, el Paráclito no vendrá a ustedes.",
+          "c": "Jn 16, 7",
+          "r": "Jesús se va para que sus discípulos crezcan. Su ausencia visible no es abandono, sino una forma más honda de presencia por el Espíritu. A veces también en la oración Dios parece retirarse, y todo se vuelve árido. Son tiempos en que la fe madura. Si hoy rezar te cuesta y no sientes nada, no lo dejes: persevera, porque Él sigue obrando en lo escondido."
+        },
+        {
+          "q": "Les daré un corazón nuevo y pondré en ustedes un espíritu nuevo; les quitaré el corazón de piedra.",
+          "c": "Ez 36, 26",
+          "r": "El Espíritu Santo puede ablandar lo que años de heridas endurecieron. Hay rencores familiares que parecen de piedra: hermanos que no se hablan, padres e hijos distanciados. Lo que a ti te resulta imposible, Él lo puede transformar. A pocos días de Navidad, pídele un corazón de carne para dar el primer paso hacia esa persona, aunque sea con un mensaje breve."
+        },
+        {
+          "q": "Desbordo de gozo en el Señor, mi alma se alegra en mi Dios, porque me ha vestido con vestiduras de salvación.",
+          "c": "Is 61, 10",
+          "r": "María fue llevada al cielo en cuerpo y alma. Esto nos recuerda que el cuerpo no es un estorbo ni un objeto, sino parte de lo que Dios salva y glorifica. Tu cuerpo merece respeto, descanso y pureza, y también el de los demás. Pídele a la Virgen que te enseñe a cuidar tu cuerpo como templo, y a mirar a otros con limpieza de corazón."
+        },
+        {
+          "q": "El Señor Dios le dará el trono de David, su padre; reinará para siempre, y su reino no tendrá fin.",
+          "c": "Lc 1, 32-33",
+          "r": "En este cuarto domingo de Adviento escuchamos el anuncio a María. El Hijo que concebirá reinará sin fin, y ella, por ser su Madre, comparte su realeza. Los poderes del mundo pasan; el reinado de Cristo permanece. María es Reina porque dejó que su Hijo reinara en todo. Dale hoy a Jesús el trono de un área de tu vida: tu dinero, tu tiempo o tu celular."
+        }
+      ]
+    }
   }
 }
