@@ -92,6 +92,10 @@ summary::-webkit-details-marker{display:none}
  .card{padding-top:40px}
  h2{font-size:44px}
 }
+.modo{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 16px}
+.modo button{min-height:60px;padding:8px 10px;border-radius:14px;border:1px solid var(--line);background:var(--bg);font:600 16px/1.25 Figtree,sans-serif}.modo small{display:block;font-weight:400;font-size:13px;opacity:.85}
+.modo button[aria-pressed=true]{background:var(--rose);border-color:var(--rose);color:#fff}
+.mlist small{display:block;font-weight:400;font-size:14px;color:var(--rose)}
 #mic{flex:none;width:58px;display:grid;place-items:center;padding:0}#mic svg{width:24px;height:24px}
 #mic[aria-pressed=true]{background:var(--rose);border-color:var(--rose);color:#fff;animation:mp 1.6s ease-in-out infinite}
 @keyframes mp{50%{box-shadow:0 0 0 7px color-mix(in srgb,var(--rose) 25%,transparent)}}
@@ -154,7 +158,7 @@ summary::-webkit-details-marker{display:none}
    <div class="chips"><button id="tm" aria-label="Texto más pequeño">A−</button><button id="tp" aria-label="Texto más grande">A+</button></div>
    <h3>Rosario</h3>
    <div class="chips"><button id="reset">Empezar de nuevo</button></div>
-   <p style="font-size:13px;color:var(--soft);margin:14px 0 0">Versión 9 · reflexiones nuevas cada semana</p>
+   <p style="font-size:13px;color:var(--soft);margin:14px 0 0">Versión 10 · reflexiones e imágenes nuevas cada semana</p>
   </div>
  </details>
 </header>
@@ -392,8 +396,26 @@ glo:[
 ()=>sky("#1d3a7a","#9fc0ea")+`${cloud(60,150,1.3,"#e8f0fb")}${cloud(260,156,1.2,"#e8f0fb")}`+glow(160,80,70)+`<circle cx="160" cy="80" r="30" fill="#fff3c0" opacity=".8"/>`+`<g ${an("fl",5)}>${fig(160,62,"#f4efe6","#2e5aa8",1.1)}<path d="M136 128q24 14 48 0q-6 12-24 12q-18 0-24-12z" fill="#e8e1d6"/></g>`+Array.from({length:12},(_,i)=>{const a=(200+i*12.7)*Math.PI/180;return`<circle cx="${(160+64*Math.cos(a)).toFixed(1)}" cy="${(80+64*Math.sin(a)).toFixed(1)}" r="2.5" fill="#fff" ${an("tw",2.5,(i*.2).toFixed(1))}/>`}).join(""),
 ()=>sky("#0f2a66","#3f6bc0")+`<g ${an("spin",36,0,"linear infinite")}>${Array.from({length:24},(_,i)=>`<rect x="159" y="0" width="2" height="54" fill="#ffd36b" opacity=".35" transform="rotate(${i*15} 160 96)"/>`).join("")}</g>`+glow(160,96,60)+fig(160,96,"#f4efe6","#2e5aa8",1.1)+`<g ${an("dsc",6,0,"ease-out infinite")}><path d="M144 82l4-14 6 8 6-12 6 12 6-8 4 14z" fill="#f2c94c" stroke="#d9a72f"/></g>`+Array.from({length:12},(_,i)=>{const a=(i*30)*Math.PI/180;return`<circle cx="${(160+40*Math.cos(a)).toFixed(1)}" cy="${(74+22*Math.sin(a)).toFixed(1)}" r="2.4" fill="#fff" ${an("tw",2.5,(i*.2).toFixed(1))}/>`}).join("")
 ]};
-const scene=(k,i,name)=>`<figure class="scene"><svg class="an" viewBox="0 0 320 180" role="img" aria-label="${name}" preserveAspectRatio="xMidYMid slice">${SC[k][i]()}</svg></figure>`;
+/* Imágenes de la semana: escenas.json trae 20 dibujos nuevos cada domingo; si falta alguno se usa el incorporado */
+let ESC=null;try{ESC=JSON.parse(localStorage.getItem("rosarioEsc")||"null")}catch(e){}
+const escena=(k,i)=>{const x=ESC&&Array.isArray(ESC[k])&&ESC[k][i];return typeof x==="string"&&x.length>200&&!/<script|<foreignObject|\son\w+\s*=|href\s*=\s*["']?(?!#)/i.test(x)?x:null};
+const scene=(k,i,name)=>`<figure class="scene"><svg class="an" viewBox="0 0 320 180" role="img" aria-label="${name}" preserveAspectRatio="xMidYMid slice">${escena(k,i)||SC[k][i]()}</svg></figure>`;
 
+/* ===== Nuestro Rosario: una intención antes de cada misterio ===== */
+const DON=[ /* un don del Espíritu Santo por día, de domingo a sábado */
+["Temor de Dios","el don del santo temor de Dios, para amarte con reverencia y no apartarnos nunca de ti"],
+["Sabiduría","el don de sabiduría, para gustar de tus cosas y mirar nuestra vida como tú la miras"],
+["Entendimiento","el don de entendimiento, para comprender tu Palabra y vivirla en lo de cada día"],
+["Consejo","el don de consejo, para escuchar tu voz y elegir siempre el camino del bien"],
+["Fortaleza","el don de fortaleza, para permanecer firmes en la prueba y fieles en lo pequeño"],
+["Ciencia","el don de ciencia, para reconocerte en todo lo creado y dar a cada cosa su justo valor"],
+["Piedad","el don de piedad, para tratarte como Padre y amar a los demás como hermanos"]];
+const INT=[
+["Por nuestro hogar",["Señor, ponemos en tus manos nuestro hogar, a Tania y a Andrés.","Danos sabiduría para comprendernos y discernimiento para cuidarnos, y haz que cada día nos enamoremos más el uno del otro, y los dos de ti."],"Haz de nosotros, Señor, un solo corazón."],
+["Por nuestra vida espiritual",["Espíritu Santo, fortalece nuestra vida espiritual. Haz nacer en nosotros tus dones, consérvalos y hazlos crecer.","Hoy te pedimos {don}."],"Ven, Espíritu Santo, y quédate con nosotros."],
+["Por nuestro trabajo",["Señor, bendice nuestro trabajo. Danos sabiduría para hacer bien las cosas, inteligencia y fuerza para ser excelentes profesionales.","Danos discernimiento para tomar la decisión correcta en el momento correcto."],"Bendice, Señor, la obra de nuestras manos."],
+["Por los bienes que Dios nos confía",["Señor, todo lo que tenemos viene de ti. Haznos buenos administradores de tu bendición: que sepamos agradecerla, cuidarla y hacerla crecer.","Líbranos del derroche, enséñanos a distinguir lo necesario y a gastar con prudencia, para que tu bendición permanezca en nuestra casa."],"Enséñanos, Señor, a cuidar lo que nos das."],
+["Por nuestras familias",["Señor, te encomendamos a nuestros padres, a nuestros hermanos y a nuestra perrita, que también es familia.","Dales buena salud, paz, tranquilidad y serenidad en todo momento, y que nunca falte la comida en sus mesas."],"Cuida, Señor, a los que amamos."]];
 const DAYS=["Domingo","Lunes","Martes","Miércoles","Jueves","Viernes","Sábado"];
 const BYDAY=["glo","goz","dol","glo","lum","dol","goz"];
 const ORD=["Primer","Segundo","Tercer","Cuarto","Quinto"];
@@ -401,7 +423,7 @@ const now=new Date(),today=now.getDay();
 const dayNum=Math.floor((now.getTime()-now.getTimezoneOffset()*60000)/86400000);
 const RI=dayNum%3;
 
-let st={set:BYDAY[today],cur:0,fat:true,jacs:[0,2],lit:false,mig:false,ps:20,int:"",lang:"es",pron:true,duo:false,rate:0.42,ben:false,date:now.toDateString()};
+let st={set:BYDAY[today],cur:0,fat:true,jacs:[0,2],lit:false,mig:false,ps:20,int:"",lang:"es",pron:true,duo:false,rate:0.42,ben:false,modo:"gen",date:now.toDateString()};
 try{const s=JSON.parse(localStorage.getItem("rosario3")||"null");if(s)st=Object.assign(st,s)}catch(e){}
 if(st.date!==now.toDateString()){st.date=now.toDateString();st.set=BYDAY[today];st.cur=0;st.int=""}
 const save=()=>{try{localStorage.setItem("rosario3",JSON.stringify(st))}catch(e){}};
@@ -422,6 +444,7 @@ function build(){
  A({b:"L2",k:"gloria",t:"Gloria",ini:1});
  for(let d=0;d<5;d++){
   const ann=d===0?"L2":"p"+11*d, gb=d<4?"p"+11*(d+1):"p0";
+  if(st.modo==="dos")A({b:ann,k:"intn",d,t:INT[d][0]});
   A({b:ann,k:"mist",d,t:ORD[d]+" misterio "+M[st.set].adj});
   A({b:ann,k:"pn",t:"Padre Nuestro",d});
   for(let j=0;j<10;j++)A({b:"p"+(1+11*d+j),k:"am",t:"Ave María",n:j+1,of:10,d});
@@ -467,6 +490,8 @@ function body(s){
  switch(s.k){
   case"mist":{const [n,f,R3]=M[st.set].l[s.d];let [q,c,r]=R3[RI];const ex=remota(s.d);if(ex){q=esc(ex.q);c=esc(ex.c);r=esc(ex.r)}
    return`${scene(st.set,s.d,n)}<p class="myst">${n}</p><div class="quote"><p>«${q}»</p><p class="cite">${c}</p></div><p class="lbl">Para meditar</p><p>${r}</p><p class="fruto">Fruto del misterio: ${f}.</p>`}
+  case"intn":{const [,ps,re]=INT[s.d];
+   return(s.d===1?`<p class="lbl">Don de hoy: ${DON[today][0]}</p>`:"")+ps.map(p=>`<p>${p.replace("{don}",DON[today][1])}</p>`).join("")+`<p class="r">${re}</p>`}
   case"gloria":{let h=T("gloria");
    if(!s.ini&&st.fat)h+=`<hr><p class="lbl">Oración de Fátima</p>`+T("fatima");
    if(!s.ini&&st.jacs.length)h+=`<hr><p class="lbl">Jaculatorias</p>`+st.jacs.slice().sort().map(i=>`<p>${JAC[i]}</p>`).join("");
@@ -484,6 +509,7 @@ function meta(s){
  else if(s.end)m+="Para terminar";
  else if(steps.indexOf(s)<8)m+="Oraciones iniciales";
  else m+="Oraciones finales";
+ if(s.k==="intn")m+=" · Nuestra intención";
  if(s.k==="mist")m+=" · Reflexión de hoy";
  if(s.k==="am"){m+=` · ${s.n} de ${s.of}${s.sub?" — "+s.sub:""}`;
   m+=`<span class="dots">${Array.from({length:s.of},(_,i)=>`<b class="${i<s.n?"f":""}"></b>`).join("")}</span>`}
@@ -491,7 +517,7 @@ function meta(s){
 }
 function render(){
  document.documentElement.style.setProperty("--ps",st.ps+"px");
- document.getElementById("day").textContent=`${DAYS[today]} · Misterios ${M[st.set].n}`+(st.set!==BYDAY[today]?" (elegidos por ti)":"");
+ document.getElementById("day").textContent=(st.modo==="dos"?"Nuestro Rosario · ":"")+`${DAYS[today]} · Misterios ${M[st.set].n}`+(st.set!==BYDAY[today]?" (elegidos por ti)":"");
  document.querySelectorAll("#sets button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.s===st.set));
  document.getElementById("fat").checked=st.fat;document.getElementById("lit").checked=st.lit;document.getElementById("mig").checked=st.mig;document.getElementById("ben").checked=st.ben;
  document.querySelectorAll("#jacs input").forEach(c=>c.checked=st.jacs.includes(+c.dataset.j));
@@ -507,14 +533,14 @@ function render(){
  document.querySelectorAll(".ring").forEach(e=>e.classList.toggle("on",!!s&&e.dataset.r===s.b));
  document.documentElement.dataset.set=st.set;
  const anim=()=>{card.classList.remove("in-f","in-b");if(RM)return;void card.offsetWidth;card.classList.add(dir>0?"in-f":"in-b")};
- if(!s){card.innerHTML=`<div class="done">${emblem(st.set)}<h2>Rosario completado</h2><p class="sub">Misterios ${M[st.set].n}</p><div class="txt" style="margin:18px auto 0"><p class="intent" id="intOut"></p><div class="quote"><p>«${fr[0]}»</p><p class="cite">${fr[1]}</p></div><p>Que la Virgen María te acompañe hoy y siempre.</p></div></div>`;
+ if(!s){card.innerHTML=`<div class="done">${emblem(st.set)}<h2>Rosario completado</h2><p class="sub">Misterios ${M[st.set].n}</p><div class="txt" style="margin:18px auto 0"><p class="intent" id="intOut"></p><div class="quote"><p>«${fr[0]}»</p><p class="cite">${fr[1]}</p></div><p>${st.modo==="dos"?"Que la Virgen María guarde nuestro hogar y nos haga un solo corazón, hoy y siempre.":"Que la Virgen María te acompañe hoy y siempre."}</p></div></div>`;
   const io=document.getElementById("intOut");io.textContent=st.int.trim()?"Ofrecido por: "+st.int.trim():"";if(!st.int.trim())io.remove();
   prev.disabled=false;next.textContent="Rezar de nuevo";anim();save();return}
  if(s.k==="inicio"){const S=M[st.set];
-  card.innerHTML=`<div class="hero">${emblem(st.set)}<p class="meta" style="justify-content:center">Hoy es ${DAYS[today]}</p><h2>Misterios ${S.n}</h2><p class="days">Se rezan: ${S.days}</p><p class="sub">${S.sub}</p></div>
+  card.innerHTML=`<div class="modo" role="group" aria-label="Qué Rosario vamos a rezar"><button data-modo="gen" aria-pressed="${st.modo!=="dos"}">Rosario general<small>Para rezar con todos</small></button><button data-modo="dos" aria-pressed="${st.modo==="dos"}">Nuestro Rosario<small>Tania y Andrés</small></button></div><div class="hero">${emblem(st.set)}<p class="meta" style="justify-content:center">Hoy es ${DAYS[today]}</p><h2>Misterios ${S.n}</h2><p class="days">Se rezan: ${S.days}</p><p class="sub">${S.sub}</p></div>
   <div class="quote"><p>«${fr[0]}»</p><p class="cite">${fr[1]}</p></div>
   <p class="lbl">Los cinco misterios</p>
-  <ol class="mlist">${S.l.map((m,i)=>`<li><button data-m="${i}"><b>${i+1}</b><span>${m[0]}</span></button></li>`).join("")}</ol>
+  <ol class="mlist">${S.l.map((m,i)=>`<li><button data-m="${i}"><b>${i+1}</b><span>${m[0]}${st.modo==="dos"?`<small>${INT[i][0]}</small>`:""}</span></button></li>`).join("")}</ol>
   <label class="lbl" for="int">Mi intención</label><input id="int" class="int" maxlength="160" placeholder="Por quién o por qué ofreces este Rosario">`;
   document.getElementById("int").value=st.int;
   prev.disabled=true;next.textContent="Comenzar el Rosario";anim();save();return}
@@ -527,7 +553,8 @@ function go(i){i=Math.max(0,Math.min(steps.length,i));dir=i>=st.cur?1:-1;st.cur=
  try{navigator.vibrate&&navigator.vibrate(8)}catch(e){}
  const t=card.getBoundingClientRect().top;if(t<0||t>innerHeight*.65)window.scrollTo({top:Math.max(0,scrollY+t-8),behavior:RM?"auto":"smooth"})}
 const nextFn=()=>{if(st.cur>=steps.length){dir=1;st.cur=0;render();window.scrollTo({top:0,behavior:RM?"auto":"smooth"});return}go(st.cur+1)};
-card.addEventListener("click",e=>{const b=e.target.closest("[data-m]");if(b)go(steps.findIndex(s=>s.k==="mist"&&s.d===+b.dataset.m))});
+card.addEventListener("click",e=>{const o=e.target.closest("[data-modo]");if(o){if(o.dataset.modo!==st.modo){st.modo=o.dataset.modo;st.cur=0;build();render()}return}
+ const b=e.target.closest("[data-m]");if(b)go(steps.findIndex(s=>(s.k==="mist"||s.k==="intn")&&s.d===+b.dataset.m))});
 card.addEventListener("input",e=>{if(e.target.id==="int"){st.int=e.target.value;save()}});
 document.getElementById("sets").innerHTML=Object.keys(M).map(k=>`<button data-s="${k}">${M[k].n}<small>${M[k].days}</small></button>`).join("");
 document.getElementById("jacs").innerHTML=JAC.map((j,i)=>`<label class="tog"><input type="checkbox" data-j="${i}"> ${j.split(" — ")[0]}</label>`).join("");
@@ -547,7 +574,7 @@ document.getElementById("reset").addEventListener("click",()=>{st.cur=0;document
 document.getElementById("next").addEventListener("click",nextFn);
 document.getElementById("prev").addEventListener("click",()=>go(st.cur>=steps.length?steps.length-1:st.cur-1));
 ros.addEventListener("click",e=>{const b=e.target.closest("[data-b]");if(b&&b.dataset.b in first)go(first[b.dataset.b])});
-document.addEventListener("keydown",e=>{if(e.target.closest("input,summary,.sheet"))return;
+document.addEventListener("keydown",e=>{if(e.target.closest("input,summary,.sheet,.modo"))return;
  if(e.key==="ArrowRight"||e.key===" "){e.preventDefault();nextFn()}else if(e.key==="ArrowLeft"){e.preventDefault();if(st.cur>0)go(st.cur-1)}});
 let tx=null,ty=0;
 card.addEventListener("touchstart",e=>{tx=e.touches[0].clientX;ty=e.touches[0].clientY},{passive:true});
@@ -563,6 +590,11 @@ try{fetch("reflexiones.json?d="+hoyKey,{cache:"no-store"}).then(r=>r.ok?r.json()
  const keep={};Object.keys(j.dias).filter(k=>k>=hoyKey).slice(0,14).forEach(k=>keep[k]=j.dias[k]);REM=keep;
  try{localStorage.setItem("rosarioRem",JSON.stringify(keep))}catch(e){}
  if(steps[st.cur]&&steps[st.cur].k==="mist")render()}).catch(()=>{})}catch(e){}
+
+try{fetch("escenas.json?d="+hoyKey,{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.semana||(ESC&&ESC.semana===j.semana))return;
+ ESC={semana:j.semana,goz:j.goz,lum:j.lum,dol:j.dol,glo:j.glo};
+ try{localStorage.setItem("rosarioEsc",JSON.stringify(ESC))}catch(e){}
+ if(!vOn&&steps[st.cur]&&steps[st.cur].k==="mist")render()}).catch(()=>{})}catch(e){}
 
 /* ===== Rezar con la voz ===== */
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
