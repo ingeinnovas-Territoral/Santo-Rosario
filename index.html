@@ -158,7 +158,7 @@ summary::-webkit-details-marker{display:none}
    <div class="chips"><button id="tm" aria-label="Texto más pequeño">A−</button><button id="tp" aria-label="Texto más grande">A+</button></div>
    <h3>Rosario</h3>
    <div class="chips"><button id="reset">Empezar de nuevo</button></div>
-   <p style="font-size:13px;color:var(--soft);margin:14px 0 0">Versión 10 · reflexiones e imágenes nuevas cada semana</p>
+   <p style="font-size:13px;color:var(--soft);margin:14px 0 0">Versión 11 · reflexiones e imágenes nuevas cada semana</p>
   </div>
  </details>
 </header>
@@ -411,7 +411,7 @@ const DON=[ /* un don del Espíritu Santo por día, de domingo a sábado */
 ["Ciencia","el don de ciencia, para reconocerte en todo lo creado y dar a cada cosa su justo valor"],
 ["Piedad","el don de piedad, para tratarte como Padre y amar a los demás como hermanos"]];
 const INT=[
-["Por nuestro hogar",["Señor, ponemos en tus manos nuestro hogar, a Tania y a Andrés.","Danos sabiduría para comprendernos y discernimiento para cuidarnos, y haz que cada día nos enamoremos más el uno del otro, y los dos de ti."],"Haz de nosotros, Señor, un solo corazón."],
+["Por nuestro hogar",["Señor, ponemos en tus manos nuestro hogar, a Tannia y a Andrés.","Danos sabiduría para comprendernos y discernimiento para cuidarnos, y haz que cada día nos enamoremos más el uno del otro, y los dos de ti."],"Haz de nosotros, Señor, un solo corazón."],
 ["Por nuestra vida espiritual",["Espíritu Santo, fortalece nuestra vida espiritual. Haz nacer en nosotros tus dones, consérvalos y hazlos crecer.","Hoy te pedimos {don}."],"Ven, Espíritu Santo, y quédate con nosotros."],
 ["Por nuestro trabajo",["Señor, bendice nuestro trabajo. Danos sabiduría para hacer bien las cosas, inteligencia y fuerza para ser excelentes profesionales.","Danos discernimiento para tomar la decisión correcta en el momento correcto."],"Bendice, Señor, la obra de nuestras manos."],
 ["Por los bienes que Dios nos confía",["Señor, todo lo que tenemos viene de ti. Haznos buenos administradores de tu bendición: que sepamos agradecerla, cuidarla y hacerla crecer.","Líbranos del derroche, enséñanos a distinguir lo necesario y a gastar con prudencia, para que tu bendición permanezca en nuestra casa."],"Enséñanos, Señor, a cuidar lo que nos das."],
@@ -537,7 +537,7 @@ function render(){
   const io=document.getElementById("intOut");io.textContent=st.int.trim()?"Ofrecido por: "+st.int.trim():"";if(!st.int.trim())io.remove();
   prev.disabled=false;next.textContent="Rezar de nuevo";anim();save();return}
  if(s.k==="inicio"){const S=M[st.set];
-  card.innerHTML=`<div class="modo" role="group" aria-label="Qué Rosario vamos a rezar"><button data-modo="gen" aria-pressed="${st.modo!=="dos"}">Rosario general<small>Para rezar con todos</small></button><button data-modo="dos" aria-pressed="${st.modo==="dos"}">Nuestro Rosario<small>Tania y Andrés</small></button></div><div class="hero">${emblem(st.set)}<p class="meta" style="justify-content:center">Hoy es ${DAYS[today]}</p><h2>Misterios ${S.n}</h2><p class="days">Se rezan: ${S.days}</p><p class="sub">${S.sub}</p></div>
+  card.innerHTML=`<div class="modo" role="group" aria-label="Qué Rosario vamos a rezar"><button data-modo="gen" aria-pressed="${st.modo!=="dos"}">Rosario general<small>Para rezar con todos</small></button><button data-modo="dos" aria-pressed="${st.modo==="dos"}">Nuestro Rosario<small>Tannia y Andrés</small></button></div><div class="hero">${emblem(st.set)}<p class="meta" style="justify-content:center">Hoy es ${DAYS[today]}</p><h2>Misterios ${S.n}</h2><p class="days">Se rezan: ${S.days}</p><p class="sub">${S.sub}</p></div>
   <div class="quote"><p>«${fr[0]}»</p><p class="cite">${fr[1]}</p></div>
   <p class="lbl">Los cinco misterios</p>
   <ol class="mlist">${S.l.map((m,i)=>`<li><button data-m="${i}"><b>${i+1}</b><span>${m[0]}${st.modo==="dos"?`<small>${INT[i][0]}</small>`:""}</span></button></li>`).join("")}</ol>
