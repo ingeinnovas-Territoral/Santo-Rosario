@@ -158,7 +158,7 @@ summary::-webkit-details-marker{display:none}
    <div class="chips"><button id="tm" aria-label="Texto más pequeño">A−</button><button id="tp" aria-label="Texto más grande">A+</button></div>
    <h3>Rosario</h3>
    <div class="chips"><button id="reset">Empezar de nuevo</button></div>
-   <p style="font-size:13px;color:var(--soft);margin:14px 0 0">Versión 11 · reflexiones e imágenes nuevas cada semana</p>
+   <p style="font-size:13px;color:var(--soft);margin:14px 0 0">Versión 12 · intenciones que cambian cada día</p>
   </div>
  </details>
 </header>
@@ -490,7 +490,7 @@ function body(s){
  switch(s.k){
   case"mist":{const [n,f,R3]=M[st.set].l[s.d];let [q,c,r]=R3[RI];const ex=remota(s.d);if(ex){q=esc(ex.q);c=esc(ex.c);r=esc(ex.r)}
    return`${scene(st.set,s.d,n)}<p class="myst">${n}</p><div class="quote"><p>«${q}»</p><p class="cite">${c}</p></div><p class="lbl">Para meditar</p><p>${r}</p><p class="fruto">Fruto del misterio: ${f}.</p>`}
-  case"intn":{const [,ps,re]=INT[s.d];
+  case"intn":{let [,ps,re]=INT[s.d];const ix=(REM[hoyKey]||{}).i,ri=Array.isArray(ix)&&ix[s.d];if(ri&&Array.isArray(ri.p)&&ri.p.length&&ri.r){ps=ri.p.map(esc);re=esc(ri.r)}
    return(s.d===1?`<p class="lbl">Don de hoy: ${DON[today][0]}</p>`:"")+ps.map(p=>`<p>${p.replace("{don}",DON[today][1])}</p>`).join("")+`<p class="r">${re}</p>`}
   case"gloria":{let h=T("gloria");
    if(!s.ini&&st.fat)h+=`<hr><p class="lbl">Oración de Fátima</p>`+T("fatima");
@@ -589,7 +589,7 @@ function remota(d){const e=REM[hoyKey];if(!e||e.set!==st.set||!Array.isArray(e.m
 try{fetch("reflexiones.json?d="+hoyKey,{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.dias)return;
  const keep={};Object.keys(j.dias).filter(k=>k>=hoyKey).slice(0,14).forEach(k=>keep[k]=j.dias[k]);REM=keep;
  try{localStorage.setItem("rosarioRem",JSON.stringify(keep))}catch(e){}
- if(steps[st.cur]&&steps[st.cur].k==="mist")render()}).catch(()=>{})}catch(e){}
+ if(steps[st.cur]&&/^(mist|intn)$/.test(steps[st.cur].k))render()}).catch(()=>{})}catch(e){}
 
 try{fetch("escenas.json?d="+hoyKey,{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.semana||(ESC&&ESC.semana===j.semana))return;
  ESC={semana:j.semana,goz:j.goz,lum:j.lum,dol:j.dol,glo:j.glo};
